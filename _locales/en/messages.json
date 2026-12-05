@@ -1,0 +1,3155 @@
+{
+  "accountIdCopied": {
+    "message": "Account ID copied"
+  },
+  "accountIdCopyFailed": {
+    "message": "Could not copy the account ID"
+  },
+  "accountIdCopyHint": {
+    "message": "Click to copy the account ID"
+  },
+  "accountIdLabel": {
+    "message": "🆔 Account ID"
+  },
+  "accountSignInPrompt": {
+    "message": "Sign in to manage your account and status."
+  },
+  "accountSubscriptionBasic": {
+    "message": "Basic"
+  },
+  "accountSubscriptionExpires": {
+    "message": "Active until"
+  },
+  "accountSubscriptionLifetime": {
+    "message": "Lifetime"
+  },
+  "accountSubscriptionTitle": {
+    "message": "Status"
+  },
+  "accountSubscriptionTrial": {
+    "message": "trial"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "aiReviewReplyDesc": {
+    "message": "Answers a review with text written by AI from the buyer's own words instead of a fixed template. If the AI is unavailable, your template for that rating is sent. Runs in the background while the browser is open."
+  },
+  "aiReviewReplyHint": {
+    "message": "Up to 300 characters. Shares the lot-text allowance of 1000 generations per month."
+  },
+  "aiReviewReplyModalDesc": {
+    "message": "The reply is published publicly in your name, so the AI never promises refunds or discounts, never admits fault and never leaves contacts outside FunPay. If a reply fails the check, your template from \"Auto-reply to reviews\" is sent instead."
+  },
+  "aiReviewReplyNoteLabel": {
+    "message": "Preferred tone"
+  },
+  "aiReviewReplyNotePlaceholder": {
+    "message": "For example: keep it short and informal, no emoji"
+  },
+  "aiReviewReplyRatingsLabel": {
+    "message": "Which ratings to answer"
+  },
+  "aiReviewReplySave": {
+    "message": "Save"
+  },
+  "aiReviewReplySaved": {
+    "message": "Saved"
+  },
+  "aiReviewReplySettings": {
+    "message": "Settings"
+  },
+  "aiReviewReplyTitle": {
+    "message": "AI auto-reply to a buyer review"
+  },
+  "aiReviewReplyUnsaved": {
+    "message": "Unsaved changes"
+  },
+  "authAlreadyRegisteredBody": {
+    "message": "An account is already registered with this provider. Do you want to log in instead?"
+  },
+  "authAlreadyRegisteredConfirm": {
+    "message": "Log in"
+  },
+  "authAlreadyRegisteredSwitchHint": {
+    "message": "Account already exists. Switch to the Log in tab to access it."
+  },
+  "authAlreadyRegisteredTitle": {
+    "message": "Account already exists"
+  },
+  "authCancel": {
+    "message": "Cancel"
+  },
+  "authCannotUnlinkLast": {
+    "message": "Cannot unlink the only provider - link another one first."
+  },
+  "authLink": {
+    "message": "Link"
+  },
+  "authLinkConflict": {
+    "message": "This $PROVIDER$ account is already linked to another user.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "authLinked": {
+    "message": "Linked"
+  },
+  "authLinkedAccounts": {
+    "message": "Linked accounts"
+  },
+  "authLogIn": {
+    "message": "Log In"
+  },
+  "authLogOut": {
+    "message": "Log Out"
+  },
+  "authLoggedIn": {
+    "message": "Signed in as $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Andrii"
+      }
+    }
+  },
+  "authLoggedOut": {
+    "message": "Signed out"
+  },
+  "authLoginFailed": {
+    "message": "Login failed: $REASON$",
+    "placeholders": {
+      "reason": {
+        "content": "$1",
+        "example": "OAUTH_GOOGLE_TOKEN_REJECTED"
+      }
+    }
+  },
+  "authLoginSubtitle": {
+    "message": "Use the provider you signed up with."
+  },
+  "authLoginWith": {
+    "message": "Continue with $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "authNoAccountBody": {
+    "message": "We couldn't find a FunPayLiteBot account linked to this provider. Do you want to register a new one with it?"
+  },
+  "authNoAccountConfirm": {
+    "message": "Register"
+  },
+  "authNoAccountSwitchHint": {
+    "message": "Account not found. Switch to the Register tab to create one."
+  },
+  "authNoAccountTitle": {
+    "message": "Account not found"
+  },
+  "authNotLinked": {
+    "message": "Not linked"
+  },
+  "authProviderLinked": {
+    "message": "$PROVIDER$ linked",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "authProviderUnlinked": {
+    "message": "$PROVIDER$ unlinked",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "authRegister": {
+    "message": "Register"
+  },
+  "authRegisterSubtitle": {
+    "message": "Create a new FunPayLiteBot account."
+  },
+  "authRegisterWith": {
+    "message": "Sign up with $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "authRetry": {
+    "message": "Retry"
+  },
+  "authSessionExpired": {
+    "message": "Session expired. Please log in again."
+  },
+  "authTelegramFastLoginUnsupported": {
+    "message": "Telegram's instant-login doesn't redirect back to extensions. Please log in by QR code or phone number instead."
+  },
+  "authUnlink": {
+    "message": "Unlink"
+  },
+  "autoReplyAddRule": {
+    "message": "Add rule"
+  },
+  "autoReplyColEnabled": {
+    "message": "On"
+  },
+  "autoReplyColKeyword": {
+    "message": "Keyword / phrase"
+  },
+  "autoReplyColMode": {
+    "message": "Mode"
+  },
+  "autoReplyColResponse": {
+    "message": "Response"
+  },
+  "autoReplyDesc": {
+    "message": "Automatically sends a configured response when a buyer's message exactly matches a command or contains a given word or phrase. Runs in the background while the browser is open."
+  },
+  "autoReplyKeywordPlaceholder": {
+    "message": "e.g. price"
+  },
+  "autoReplyModalDesc": {
+    "message": "Add rules. For each new buyer message, the first matching rule fires. \"Exact match\" - the message equals the keyword; \"Contains\" - the keyword occurs in the message."
+  },
+  "autoReplyModeContains": {
+    "message": "Contains"
+  },
+  "autoReplyModeExact": {
+    "message": "Exact match"
+  },
+  "autoReplyResponsePlaceholder": {
+    "message": "Response text"
+  },
+  "autoReplySettings": {
+    "message": "Settings"
+  },
+  "autoReplyTitle": {
+    "message": "Keyword auto-reply"
+  },
+  "autoReplyVars": {
+    "message": "Variables: {buyername} - buyer's name, {date} - date and time."
+  },
+  "autoTranslateModeAuto": {
+    "message": "Translate automatically on save"
+  },
+  "autoTranslateModeButton": {
+    "message": "Translate on button press"
+  },
+  "availableForSubscribers": {
+    "message": "This feature is available only with Community status"
+  },
+  "bindMessage": {
+    "message": "Message"
+  },
+  "bindMessagePlaceholder": {
+    "message": "Message Text"
+  },
+  "bindName": {
+    "message": "Name"
+  },
+  "bindNamePlaceholder": {
+    "message": "Short name"
+  },
+  "bulkActivate": {
+    "message": "Switch on"
+  },
+  "bulkActivatedN": {
+    "message": "switched on: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkCancel": {
+    "message": "Stop"
+  },
+  "bulkCancelled": {
+    "message": "stopped"
+  },
+  "bulkChipsOnly": {
+    "message": "Currency lots are not deleted this way - set their stock to zero instead"
+  },
+  "bulkDeactivate": {
+    "message": "Switch off"
+  },
+  "bulkDeactivatedN": {
+    "message": "switched off: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkDelete": {
+    "message": "Delete"
+  },
+  "bulkDeleteAsk": {
+    "message": "This will delete $COUNT$ lot(s). It cannot be undone.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkDeleteAskChips": {
+    "message": "This will delete $COUNT$ lot(s). Currency lots are skipped - they cannot be deleted this way. It cannot be undone.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkDeleteConfirm": {
+    "message": "Delete: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkDeleteTitle": {
+    "message": "Delete the selected lots?"
+  },
+  "bulkDeletedN": {
+    "message": "deleted: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkEnter": {
+    "message": "Select lots"
+  },
+  "bulkExit": {
+    "message": "Done"
+  },
+  "bulkFailedN": {
+    "message": "failed: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkLotEdit": {
+    "message": "Bulk lot editing"
+  },
+  "bulkLotEditDesc": {
+    "message": "Adds a \"Select lots\" button to your offers page and to your own profile: pick any number of lots and switch them on or off, change their price, or delete them. Inside a section you can also drag lots into a new order, which is applied by recreating the ones that moved."
+  },
+  "bulkNothingSelected": {
+    "message": "Pick lots - click a row"
+  },
+  "bulkOrderApply": {
+    "message": "Apply order"
+  },
+  "bulkOrderAsk": {
+    "message": "Lots to be recreated: $COUNT$ of $TOTAL$. Their ids will change, so links to them in chats and on other sites stop working and the lots lose their age. Auto-delivery goods are carried over. The copy is created before the original is deleted, so no lot can go missing.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "bulkOrderAskAtCap": {
+    "message": "You already have as many lots in this section as FunPay allows, so a copy may not fit beside its original. Then the lots will be recreated the other way round: deleted first, then created. Before a lot is deleted, all of its data, auto-delivery goods included, is saved, and if FunPay will not create it again, it can be restored. Lots to recreate: $COUNT$ of $TOTAL$. They get new numbers and lose their age.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "bulkOrderConfirm": {
+    "message": "Recreate: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkOrderDone": {
+    "message": "Order applied. Lots recreated: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkOrderDuplicate": {
+    "message": "Lot $ID$ now exists twice - the extra copy can be deleted by hand",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkOrderFailed": {
+    "message": "The order was only partly applied"
+  },
+  "bulkOrderHint": {
+    "message": "Drag a row to change the order"
+  },
+  "bulkOrderLost": {
+    "message": "Lot \"$TITLE$\" was deleted, and FunPay would not create it again",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkOrderLotLimit": {
+    "message": "You already have as many lots in this section as FunPay allows, so a copy will not fit beside its original. Press \"Apply order\" again and the lots will be recreated the other way round: deleted first, then created."
+  },
+  "bulkOrderMovedN": {
+    "message": "Moved: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkOrderNothing": {
+    "message": "The order is already this"
+  },
+  "bulkOrderReset": {
+    "message": "Undo moves"
+  },
+  "bulkOrderTitle": {
+    "message": "Apply the new order?"
+  },
+  "bulkPrice": {
+    "message": "Edit price"
+  },
+  "bulkPriceApply": {
+    "message": "Apply"
+  },
+  "bulkPriceApplyN": {
+    "message": "Apply to $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkPriceChanging": {
+    "message": "Will change: $COUNT$ of $TOTAL$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "10"
+      },
+      "total": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "bulkPriceLead": {
+    "message": "Applies to selected lots: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkPriceMax": {
+    "message": "Not above"
+  },
+  "bulkPriceMin": {
+    "message": "Not below"
+  },
+  "bulkPriceModeSet": {
+    "message": "Set"
+  },
+  "bulkPriceMore": {
+    "message": "…and $COUNT$ more",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkPriceOpDown": {
+    "message": "Decrease"
+  },
+  "bulkPriceOpUp": {
+    "message": "Increase"
+  },
+  "bulkPricePreview": {
+    "message": "What you get"
+  },
+  "bulkPriceRound": {
+    "message": "Round to whole"
+  },
+  "bulkPriceTitle": {
+    "message": "Change price"
+  },
+  "bulkPriceUnreadable": {
+    "message": "No preview for: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkPricedN": {
+    "message": "repriced: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkRateLimited": {
+    "message": "FunPay asked us to slow down - stopped"
+  },
+  "bulkRestoreAsk": {
+    "message": "Lot \"$TITLE$\" was deleted while changing the order and has not been created again yet. All of its data, auto-delivery goods included, is saved. Create it now?",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkRestoreConfirm": {
+    "message": "Create the lot"
+  },
+  "bulkRestoreDone": {
+    "message": "Lot \"$TITLE$\" has been created again. Reload the page to see it in the list.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkRestoreFailed": {
+    "message": "Could not create lot \"$TITLE$\": $ERROR$. The data is saved - try again later.",
+    "placeholders": {
+      "error": {
+        "content": "$2"
+      },
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkRestoreForget": {
+    "message": "Forget"
+  },
+  "bulkRestoreForgetAsk": {
+    "message": "The saved data of lot \"$TITLE$\" will be deleted, and it cannot be restored after that. If you have already created it yourself, forget it. If not, keep it, and we will offer it again when you open this section.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkRestoreForgetTitle": {
+    "message": "Forget this lot?"
+  },
+  "bulkRestoreKeep": {
+    "message": "Keep"
+  },
+  "bulkRestoreNoRoom": {
+    "message": "there is no free slot in the section under FunPay's limit"
+  },
+  "bulkRestoreNotNow": {
+    "message": "Not now"
+  },
+  "bulkRestoreTitle": {
+    "message": "A lot was not created again"
+  },
+  "bulkSelectAll": {
+    "message": "All"
+  },
+  "bulkSelectedN": {
+    "message": "Selected: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkSkippedN": {
+    "message": "unchanged: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkUnknownN": {
+    "message": "unknown: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "calendarMonthSelect": {
+    "message": "Month"
+  },
+  "calendarNextMonth": {
+    "message": "Next month"
+  },
+  "calendarPrevMonth": {
+    "message": "Previous month"
+  },
+  "calendarYearSelect": {
+    "message": "Year"
+  },
+  "changelogDesc": {
+    "message": "The list of changes by extension version - new features, improvements, and fixes."
+  },
+  "changelogEmpty": {
+    "message": "The changelog isn't available right now. Every release is announced on our Telegram channel."
+  },
+  "changelogHeading": {
+    "message": "What changed"
+  },
+  "changelogInstalled": {
+    "message": "you're on this one"
+  },
+  "changelogLoading": {
+    "message": "Loading the changelog…"
+  },
+  "changelogTypeAdded": {
+    "message": "New"
+  },
+  "changelogTypeFixed": {
+    "message": "Fixed"
+  },
+  "changelogTypeImproved": {
+    "message": "Improved"
+  },
+  "changelogTypeRemoved": {
+    "message": "Removed"
+  },
+  "chartCategoriesTitle": {
+    "message": "Orders by category"
+  },
+  "chartCurrencySpentTitle": {
+    "message": "Spending by currency"
+  },
+  "chartCurrencyTitle": {
+    "message": "Revenue by currency"
+  },
+  "chartOrdersTitle": {
+    "message": "Orders by day"
+  },
+  "chartProfitTitle": {
+    "message": "Revenue by day"
+  },
+  "chartSpentTitle": {
+    "message": "Spending by day"
+  },
+  "chartStatusTitle": {
+    "message": "Orders by status"
+  },
+  "chartsEmpty": {
+    "message": "No data for the selected period"
+  },
+  "checkSubscription": {
+    "message": "Check status"
+  },
+  "commonClose": {
+    "message": "Close"
+  },
+  "communityActiveBadge": {
+    "message": "Active"
+  },
+  "communityLinkTelegramFirst": {
+    "message": "Link Telegram in the user menu first, then come back."
+  },
+  "confirmCancel": {
+    "message": "Cancel"
+  },
+  "confirmOk": {
+    "message": "OK"
+  },
+  "consentPendingHint": {
+    "message": "Confirm the request in the browser's window."
+  },
+  "consentRequestFailed": {
+    "message": "The browser would not ask for access: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Only permissions specified in the manifest may be requested."
+      }
+    }
+  },
+  "costPriceLabel": {
+    "message": "Cost price (optional)"
+  },
+  "costPriceNetProfitLabel": {
+    "message": "Net profit"
+  },
+  "costPriceNoRate": {
+    "message": "no rate"
+  },
+  "costPriceWithdrawalCommission": {
+    "message": "Withdrawal fee"
+  },
+  "customNotifyOptionBell": {
+    "message": "Bell"
+  },
+  "customNotifyOptionCashRegister": {
+    "message": "Cash register"
+  },
+  "customNotifyOptionChime": {
+    "message": "Chime"
+  },
+  "customNotifyOptionCoin": {
+    "message": "Coin"
+  },
+  "customNotifyOptionCustom": {
+    "message": "Custom sound"
+  },
+  "customNotifyOptionDefault": {
+    "message": "Default"
+  },
+  "customNotifyOptionPop": {
+    "message": "Pop"
+  },
+  "customNotifyPreviewTitle": {
+    "message": "Preview sound"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "deleteAccountBlocked": {
+    "message": "An account with an active subscription cannot be deleted. Wait until the subscription expires."
+  },
+  "deleteAccountButton": {
+    "message": "Delete FunPay Lite Bot account"
+  },
+  "deleteAccountConfirmCta": {
+    "message": "Yes, delete"
+  },
+  "deleteAccountConfirmText": {
+    "message": "Your FunPay Lite Bot account will be deleted along with your order history. Linked accounts (FunPay, Telegram, Google, VK) will be unlinked. The extension keeps working, just signed out. This cannot be undone."
+  },
+  "deleteAccountConfirmTitle": {
+    "message": "Delete your FunPay Lite Bot account?"
+  },
+  "deleteAccountDone": {
+    "message": "Account deleted"
+  },
+  "deleteAccountFailed": {
+    "message": "Could not delete the account. Please try again later."
+  },
+  "deleteAccountLabel": {
+    "message": "🗑️ Account deletion"
+  },
+  "emojiButtonTitle": {
+    "message": "Emoji"
+  },
+  "emojiGroupActivities": {
+    "message": "Activities"
+  },
+  "emojiGroupAnimals": {
+    "message": "Animals & nature"
+  },
+  "emojiGroupFood": {
+    "message": "Food & drink"
+  },
+  "emojiGroupObjects": {
+    "message": "Objects"
+  },
+  "emojiGroupPeople": {
+    "message": "People & gestures"
+  },
+  "emojiGroupRecent": {
+    "message": "Recently used"
+  },
+  "emojiGroupSmileys": {
+    "message": "Smileys & emotion"
+  },
+  "emojiGroupSymbols": {
+    "message": "Symbols & flags"
+  },
+  "emojiGroupTravel": {
+    "message": "Travel & places"
+  },
+  "emojiLoadFailed": {
+    "message": "Couldn't load the emoji"
+  },
+  "emojiNothingFound": {
+    "message": "Nothing found"
+  },
+  "emojiPanel": {
+    "message": "Emoji panel"
+  },
+  "emojiPanelDesc": {
+    "message": "Adds an emoji panel to FunPay chats."
+  },
+  "emojiSearchPlaceholder": {
+    "message": "Search emoji"
+  },
+  "enableLotTranslate": {
+    "message": "Translate lot to English"
+  },
+  "enableLotTranslateDesc": {
+    "message": "Adds a 'Translate to English' button on the lot edit page that fills the English title and description from the Russian copy."
+  },
+  "enabled": {
+    "message": "Enabled"
+  },
+  "exportCancel": {
+    "message": "Cancel"
+  },
+  "exportCountLabel": {
+    "message": "Will export:"
+  },
+  "exportDatePlaceholder": {
+    "message": "DD.MM.YYYY"
+  },
+  "exportFailed": {
+    "message": "Export failed: $REASON$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "exportFinancesEnable": {
+    "message": "Finance export"
+  },
+  "exportFinancesEnableDesc": {
+    "message": "An export button for the operations history to Excel / JSON on the balance page."
+  },
+  "exportFinancesTitle": {
+    "message": "Finance export"
+  },
+  "exportFormatJson": {
+    "message": "JSON (.json)"
+  },
+  "exportFormatLabel": {
+    "message": "Format"
+  },
+  "exportFormatXlsx": {
+    "message": "Excel (.xlsx)"
+  },
+  "exportInProgress": {
+    "message": "Exporting…"
+  },
+  "exportNoData": {
+    "message": "Nothing to export - the archive is empty for this range."
+  },
+  "exportOpenCalendar": {
+    "message": "Open calendar"
+  },
+  "exportPurchasesEnable": {
+    "message": "Purchases export"
+  },
+  "exportPurchasesEnableDesc": {
+    "message": "Adds the Export button on the Purchases page."
+  },
+  "exportPurchasesTitle": {
+    "message": "Export purchases"
+  },
+  "exportRangeAllTime": {
+    "message": "All time"
+  },
+  "exportRangeCustom": {
+    "message": "Custom"
+  },
+  "exportRangeCustomHint": {
+    "message": "Or pick custom dates:"
+  },
+  "exportRangeFrom": {
+    "message": "From"
+  },
+  "exportRangeInvalid": {
+    "message": "Choose a date range or tick «All time»."
+  },
+  "exportRangeLabel": {
+    "message": "Period"
+  },
+  "exportRangeTo": {
+    "message": "To"
+  },
+  "exportSalesEnable": {
+    "message": "Sales export"
+  },
+  "exportSalesEnableDesc": {
+    "message": "Adds the Export button on the Sales page."
+  },
+  "exportSalesTitle": {
+    "message": "Export sales"
+  },
+  "exportSubmit": {
+    "message": "Export"
+  },
+  "exportSuccess": {
+    "message": "Exported $count$ $word$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      },
+      "word": {
+        "content": "$2",
+        "example": "orders"
+      }
+    }
+  },
+  "extDescription": {
+    "message": "FunPay: auto-raise, auto-replies, sales statistics, themes"
+  },
+  "extName": {
+    "message": "FunPay Karatel Lite"
+  },
+  "extSmallName": {
+    "message": "Lite Bot"
+  },
+  "falseSubscriptionCheck": {
+    "message": "Status not granted"
+  },
+  "fastMessagesSettingsButton": {
+    "message": "Settings"
+  },
+  "fastMessagesTitle": {
+    "message": "Fast Messages"
+  },
+  "featureGatedAiReviewReply": {
+    "message": "\"AI auto-reply to a buyer review\" is a Premium feature. Get Premium to enable it."
+  },
+  "featureGatedAutoReply": {
+    "message": "\"Keyword auto-reply\" is a Premium feature. Get Premium to enable it."
+  },
+  "featureGatedBulkLotEdit": {
+    "message": "Bulk lot editing requires the Pro plan."
+  },
+  "featureGatedCommunityTitle": {
+    "message": "Available with Community"
+  },
+  "featureGatedCustomBackgroundMessage": {
+    "message": "Custom background images require the Community plan."
+  },
+  "featureGatedCustomNotifyMessage": {
+    "message": "This notification sound is only available to Community status holders."
+  },
+  "featureGatedCustomNotifySoundMessage": {
+    "message": "Uploading your own notification sound is a Pro feature."
+  },
+  "featureGatedCustomOrderSoundMessage": {
+    "message": "Playing your own sound on a new order is a Pro feature."
+  },
+  "featureGatedExportMessage": {
+    "message": "Exporting the orders archive is a Pro-tier feature. Get Pro to enable it."
+  },
+  "featureGatedFastMessagesMessage": {
+    "message": "Fast Messages is a Community-tier feature. Get Community to enable it."
+  },
+  "featureGatedFinanceStats": {
+    "message": "\"Finances\" (statistics & export) is a Premium feature. Get Premium to enable it."
+  },
+  "featureGatedHiddenToast": {
+    "message": "We won't show it again. To bring it back, open the extension settings, Customisation."
+  },
+  "featureGatedHideLockedFeatures": {
+    "message": "Hiding unavailable features requires the Community plan."
+  },
+  "featureGatedHideThis": {
+    "message": "Don't show this feature"
+  },
+  "featureGatedLotAiGenerate": {
+    "message": "AI lot text requires the Pro plan."
+  },
+  "featureGatedLotClone": {
+    "message": "Lot cloning requires the Pro plan."
+  },
+  "featureGatedLotCostPrice": {
+    "message": "\"Lot cost price\" is a Premium feature. Get Premium to enable it."
+  },
+  "featureGatedLotTransfer": {
+    "message": "Lot export requires the Premium plan."
+  },
+  "featureGatedLotTranslateMessage": {
+    "message": "Lot translation is a Pro-tier feature. Get Pro to enable it."
+  },
+  "featureGatedOpenTariffs": {
+    "message": "Open statuses"
+  },
+  "featureGatedOrderCharts": {
+    "message": "Revenue and order charts, category diagrams and your top buyers and products come with the Pro plan."
+  },
+  "featureGatedOrderConfirmReply": {
+    "message": "\"Auto-reply after order confirmation\" is a Premium feature. Get Premium to enable it."
+  },
+  "featureGatedPremiumTitle": {
+    "message": "Available with Premium"
+  },
+  "featureGatedPrivacyMode": {
+    "message": "Privacy mode requires the Community plan."
+  },
+  "featureGatedProTitle": {
+    "message": "Available with Pro"
+  },
+  "featureGatedProfileDescriptionMessage": {
+    "message": "A public profile description is available with the Community plan."
+  },
+  "featureGatedPurchasesStatsMessage": {
+    "message": "Purchase statistics is a Community-tier feature. Get Community to enable it."
+  },
+  "featureGatedQuickCopyMessage": {
+    "message": "Copy order number is a Community feature. Get Community to enable it."
+  },
+  "featureGatedRealLotPricesMessage": {
+    "message": "Real lot prices is a Pro-tier feature. Get Pro to enable it."
+  },
+  "featureGatedReviewReply": {
+    "message": "\"Auto-reply to reviews\" is a Premium feature. Get Premium to enable it."
+  },
+  "featureGatedSectionCommissionMessage": {
+    "message": "Section commission display is a Pro-tier feature. Get Pro to enable it."
+  },
+  "featureGatedSupportConfirmTickets": {
+    "message": "Filing support tickets to confirm orders is a Pro-tier feature. Get Pro to enable it."
+  },
+  "featureGatedUnconfirmedOrdersMessage": {
+    "message": "Copying unconfirmed orders is a Pro-tier feature. Get Pro to enable it."
+  },
+  "featureGatedWelcomeMessage": {
+    "message": "The welcome message is a Pro-tier feature. Get Pro to enable it."
+  },
+  "finances": {
+    "message": "Finances"
+  },
+  "financesCardExpense": {
+    "message": "Expenses"
+  },
+  "financesCardIncome": {
+    "message": "Income"
+  },
+  "financesCardNet": {
+    "message": "Net flow"
+  },
+  "financesCardOps": {
+    "message": "Total operations"
+  },
+  "financesChartTitle": {
+    "message": "Dynamics (income / expenses)"
+  },
+  "financesDetailNet": {
+    "message": "Net flow by type"
+  },
+  "financesDiagramCurrency": {
+    "message": "By currency"
+  },
+  "financesDiagramStatus": {
+    "message": "By status"
+  },
+  "financesEmpty": {
+    "message": "No data for the period"
+  },
+  "financesExport": {
+    "message": "Export"
+  },
+  "financesStatsTitle": {
+    "message": "Statistics"
+  },
+  "financesStatusCancel": {
+    "message": "Cancelled"
+  },
+  "financesStatusComplete": {
+    "message": "Completed"
+  },
+  "financesStatusWaiting": {
+    "message": "Pending"
+  },
+  "financesTopExpense": {
+    "message": "Most spent on"
+  },
+  "financesTopIncome": {
+    "message": "Most income from"
+  },
+  "financesTypeOrder": {
+    "message": "Orders"
+  },
+  "financesTypeOther": {
+    "message": "Other"
+  },
+  "financesTypePayment": {
+    "message": "Deposits"
+  },
+  "financesTypeRefund": {
+    "message": "Refunds"
+  },
+  "financesTypeWithdraw": {
+    "message": "Withdrawals"
+  },
+  "financesTypeWithdrawCancel": {
+    "message": "Withdrawal cancels"
+  },
+  "financesTypesTitle": {
+    "message": "By operation type"
+  },
+  "financesUpdate": {
+    "message": "Update"
+  },
+  "financesUpdating": {
+    "message": "Loading operations…"
+  },
+  "funPayChannel": {
+    "message": "FunPay Community channel"
+  },
+  "funPayChat": {
+    "message": "FunPay Community chat"
+  },
+  "funpayLinkBusyConfirming": {
+    "message": "Confirming…"
+  },
+  "funpayLinkBusyCreating": {
+    "message": "Creating verification lot…"
+  },
+  "funpayLinkBusyStart": {
+    "message": "Preparing…"
+  },
+  "funpayLinkBusyUnlink": {
+    "message": "Unlinking…"
+  },
+  "funpayLinkErrCantSell": {
+    "message": "Sales aren't open on this FunPay account yet, so it couldn't be linked. To open them, take FunPay's short seller test and add a phone number, then try again."
+  },
+  "funpayLinkErrCode": {
+    "message": "Verification lot not found, please try again"
+  },
+  "funpayLinkErrExpired": {
+    "message": "The link request expired, start again"
+  },
+  "funpayLinkErrFunpay": {
+    "message": "Could not read the lot from FunPay, please try again"
+  },
+  "funpayLinkErrLotFailed": {
+    "message": "Couldn't link the FunPay account: the verification lot could not be created. Most often this means sales aren't open on the account yet - it has never created a lot. To open them, take FunPay's short seller test and add a phone number, then try again."
+  },
+  "funpayLinkErrMismatch": {
+    "message": "The lot was created under a different FunPay account"
+  },
+  "funpayLinkErrSession": {
+    "message": "Your session expired, sign in again"
+  },
+  "funpayLinkFailed": {
+    "message": "Couldn’t link the FunPay account"
+  },
+  "funpayLinkSuccess": {
+    "message": "FunPay account linked"
+  },
+  "funpayLinkTitle": {
+    "message": "FunPay account"
+  },
+  "funpayUnlinkSuccess": {
+    "message": "FunPay account unlinked"
+  },
+  "goldenKeyCopied": {
+    "message": "Key copied"
+  },
+  "goldenKeyCopy": {
+    "message": "Copy"
+  },
+  "goldenKeyCopyFailed": {
+    "message": "Couldn’t copy - click anywhere on the page and try again."
+  },
+  "goldenKeyDesc": {
+    "message": "This key is stored in your FunPay cookies and is often used by external automation tools. It grants full access to your account - never share it."
+  },
+  "goldenKeyHide": {
+    "message": "Hide"
+  },
+  "goldenKeyMissing": {
+    "message": "Key not found. Sign in on funpay.com to populate it."
+  },
+  "goldenKeyRevoke": {
+    "message": "Revoke"
+  },
+  "goldenKeyRevokeCancel": {
+    "message": "Cancel"
+  },
+  "goldenKeyRevokeConfirmCta": {
+    "message": "Yes, revoke"
+  },
+  "goldenKeyRevokeConfirmText": {
+    "message": "This will drop your FunPay session in all browsers. You'll be signed out and will need to log in on funpay.com again."
+  },
+  "goldenKeyRevokeConfirmTitle": {
+    "message": "Revoke Golden Key?"
+  },
+  "goldenKeyRevokeFailed": {
+    "message": "Could not revoke the key. Try logging out manually on funpay.com."
+  },
+  "goldenKeyRevoked": {
+    "message": "Golden Key revoked"
+  },
+  "goldenKeyShow": {
+    "message": "Show"
+  },
+  "goldenKeyTitle": {
+    "message": "Authorization - Golden Key"
+  },
+  "infoVersionLabel": {
+    "message": "🔖 Extension version"
+  },
+  "instantSend": {
+    "message": "Instant Send"
+  },
+  "linkYourTelegram": {
+    "message": "Link your Telegram to check status"
+  },
+  "lotAiAgain": {
+    "message": "Generate again"
+  },
+  "lotAiButton": {
+    "message": "Write lot text"
+  },
+  "lotAiErrorBusy": {
+    "message": "Too many requests right now. Try again in a minute"
+  },
+  "lotAiErrorFeature": {
+    "message": "AI generation requires the Pro plan"
+  },
+  "lotAiErrorGeneric": {
+    "message": "Could not write the text. Try again"
+  },
+  "lotAiErrorNetwork": {
+    "message": "No connection to the server. Check your internet and try again"
+  },
+  "lotAiErrorQuota": {
+    "message": "You have used up this month of generations. The limit resets on the 1st"
+  },
+  "lotAiErrorRejected": {
+    "message": "The text did not pass our checks and was discarded. Press again, or say more clearly what you are selling"
+  },
+  "lotAiErrorSession": {
+    "message": "Sign in to FunPayLiteBot to use generation"
+  },
+  "lotAiErrorUnavailable": {
+    "message": "Generation is temporarily unavailable. Try again later"
+  },
+  "lotAiFieldDescription": {
+    "message": "Description"
+  },
+  "lotAiFieldNotWritable": {
+    "message": "This section does not allow editing this field, you can copy the text by hand"
+  },
+  "lotAiFieldPaymentMsg": {
+    "message": "Message after payment"
+  },
+  "lotAiFieldTitle": {
+    "message": "Title"
+  },
+  "lotAiGenerate": {
+    "message": "AI lot text"
+  },
+  "lotAiGenerateDesc": {
+    "message": "A button on the offer form asks the AI to write the title, description and post-purchase message from your lot data. The result appears in a separate window first, and nothing reaches the lot until you press insert."
+  },
+  "lotAiInsert": {
+    "message": "Insert into the lot"
+  },
+  "lotAiInsertNothing": {
+    "message": "Nothing to fill in this section"
+  },
+  "lotAiInserted": {
+    "message": "Text inserted. Check it and save the lot"
+  },
+  "lotAiModalTitle": {
+    "message": "Generate a lot"
+  },
+  "lotAiQuotaLeft": {
+    "message": "Generations left this month: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "lotAiSectionLabel": {
+    "message": "AI text"
+  },
+  "lotAiStart": {
+    "message": "Generate"
+  },
+  "lotAiSubjectLabel": {
+    "message": "What are you selling?"
+  },
+  "lotAiSubjectPlaceholder": {
+    "message": "e.g. a Steam account with email and 200 games"
+  },
+  "lotAiTemplateBadUrl": {
+    "message": "That does not look like a FunPay lot link. Example: https://funpay.com/lots/offer?id=12345678"
+  },
+  "lotAiTemplateDesc": {
+    "message": "We will open that lot and use its text as a style sample. It can be selling anything - only the manner is borrowed, not the content."
+  },
+  "lotAiTemplateFailed": {
+    "message": "Could not read the template lot. Check the link or remove it"
+  },
+  "lotAiTemplateLabel": {
+    "message": "Link to a template lot, optional"
+  },
+  "lotAiTemplatePlaceholder": {
+    "message": "https://funpay.com/lots/offer?id=…"
+  },
+  "lotAiUndo": {
+    "message": "Undo"
+  },
+  "lotAiUndone": {
+    "message": "Previous text restored"
+  },
+  "lotAiWorking": {
+    "message": "Writing, this usually takes a few seconds"
+  },
+  "lotClone": {
+    "message": "Lot cloning"
+  },
+  "lotCloneBulkAsk": {
+    "message": "Lots to create: $COUNT$, in the same sections, with the seller's description, parameters, price and pictures. They appear in your shop switched off: check them, set the stock and switch them on. Auto-delivery goods are not copied.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "lotCloneBulkButton": {
+    "message": "Clone to my shop"
+  },
+  "lotCloneBulkConfirm": {
+    "message": "Clone: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "lotCloneBulkDone": {
+    "message": "The new lots are created switched off: check them in your shop and switch them on."
+  },
+  "lotCloneBulkImagesFailed": {
+    "message": "Pictures not copied: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "lotCloneBulkImagesSkipped": {
+    "message": "Pictures were not copied: no access to sfunpay.com."
+  },
+  "lotCloneBulkTitle": {
+    "message": "Clone the lots to your shop?"
+  },
+  "lotCloneBulkUnresolved": {
+    "message": "Could not be picked, left at the default: $LIST$.",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "Регион: Европа"
+      }
+    }
+  },
+  "lotCloneBulkWhy": {
+    "message": "Not created: $LIST$.",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "лот уже снят с продажи"
+      }
+    }
+  },
+  "lotCloneButton": {
+    "message": "Clone lot"
+  },
+  "lotCloneDesc": {
+    "message": "Adds a \"Clone lot\" button to another seller's lot, and cloning several lots at once to their profile. The description, parameters, price and pictures are copied."
+  },
+  "lotCloneDoneN": {
+    "message": "created: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "lotCloneDraftGone": {
+    "message": "The lot's data for cloning has expired. Open the lot again and press \"Clone lot\"."
+  },
+  "lotCloneErrForbidden": {
+    "message": "you cannot sell in this section"
+  },
+  "lotCloneErrGone": {
+    "message": "the lot is no longer for sale"
+  },
+  "lotCloneErrLimit": {
+    "message": "the section is at FunPay's lot limit"
+  },
+  "lotCloneErrPrice": {
+    "message": "FunPay did not show the lot's price"
+  },
+  "lotCloneErrRate": {
+    "message": "FunPay asked to slow down"
+  },
+  "lotCloneErrUnreadable": {
+    "message": "could not read the lot"
+  },
+  "lotCloneImagesConsentBody": {
+    "message": "To copy the pictures, the extension needs access to sfunpay.com, the server where FunPay keeps lot pictures. You are asked only once."
+  },
+  "lotCloneImagesConsentCancel": {
+    "message": "Without pictures"
+  },
+  "lotCloneImagesConsentGrant": {
+    "message": "Allow"
+  },
+  "lotCloneImagesConsentTitle": {
+    "message": "Lot pictures"
+  },
+  "lotCloneImagesProgress": {
+    "message": "Pictures: $DONE$ of $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1",
+        "example": "2"
+      },
+      "total": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "lotCloneMissingAmount": {
+    "message": "stock"
+  },
+  "lotCloneMissingGoods": {
+    "message": "auto-delivery goods"
+  },
+  "lotCloneMissingImages": {
+    "message": "pictures"
+  },
+  "lotCloneNoticeImagesNoAccess": {
+    "message": "Pictures were not copied: no access to sfunpay.com. You can allow it the next time you clone; add this lot's pictures yourself."
+  },
+  "lotCloneNoticeImagesPartial": {
+    "message": "Not every picture was copied: $DONE$ of $TOTAL$. Add the rest yourself.",
+    "placeholders": {
+      "done": {
+        "content": "$1",
+        "example": "3"
+      },
+      "total": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "lotCloneNoticeLead": {
+    "message": "The form is filled in from another seller's lot. Check the fields and save the lot."
+  },
+  "lotCloneNoticeMissing": {
+    "message": "Not copied, add them yourself: $LIST$.",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "наличие, картинки"
+      }
+    }
+  },
+  "lotCloneNoticeNoPrice": {
+    "message": "Set the price yourself: the lot's page did not show it."
+  },
+  "lotCloneNoticeSource": {
+    "message": "Original lot"
+  },
+  "lotCloneNoticeUnresolved": {
+    "message": "Could not be picked, set them yourself:"
+  },
+  "lotCloneOtherPass": {
+    "message": "Second language version"
+  },
+  "lotCloneSignIn": {
+    "message": "Sign in to FunPay to create the lots in your shop"
+  },
+  "lotCloneUnreadable": {
+    "message": "Could not read this lot"
+  },
+  "lotCostPrice": {
+    "message": "Lot cost price"
+  },
+  "lotCostPriceDesc": {
+    "message": "Adds a cost-price field with a currency picker on the lot-edit page and shows your net profit. The cost price is also included in the order export. Applies to existing lots."
+  },
+  "lotManagementForeignTitle": {
+    "message": "Seller's lots"
+  },
+  "lotManagementHiddenToast": {
+    "message": "The lot management panel is hidden. To turn it back on, open the Lite Bot settings: «$SECTION$», «$SETTING$».",
+    "placeholders": {
+      "section": {
+        "content": "$1",
+        "example": "Предложения"
+      },
+      "setting": {
+        "content": "$2",
+        "example": "Панель управления лотами в профиле"
+      }
+    }
+  },
+  "lotManagementHide": {
+    "message": "Hide the lot management panel"
+  },
+  "lotManagementMenu": {
+    "message": "More"
+  },
+  "lotManagementPanel": {
+    "message": "Lot management panel on profile"
+  },
+  "lotManagementPanelDesc": {
+    "message": "Show the «Lot management» panel on FunPay profiles: lot search on any profile, lot cloning on other sellers' ones, and on yours also «Raise all offers» and lot export and import."
+  },
+  "lotManagementTitle": {
+    "message": "Lot management"
+  },
+  "lotSearchClear": {
+    "message": "Clear"
+  },
+  "lotSearchFound": {
+    "message": "Lots found: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "lotSearchLabel": {
+    "message": "Search lots"
+  },
+  "lotSearchNothing": {
+    "message": "Nothing found"
+  },
+  "lotSearchPlaceholder": {
+    "message": "Search lots: section or title"
+  },
+  "lotTransfer": {
+    "message": "Lot export"
+  },
+  "lotTransferDesc": {
+    "message": "Adds \"Export lots\" and \"Import lots\" buttons to the profile page: lots are saved to a JSON or Excel file, and new lots are created from one."
+  },
+  "lotTranslateAutoFailed": {
+    "message": "Could not translate - the lot was saved without the English text"
+  },
+  "lotTranslateAutoNoPermission": {
+    "message": "No access to the translator. Grant it in the add-on settings, or switch auto-translate on again"
+  },
+  "lotTranslateButton": {
+    "message": "Translate from Russian"
+  },
+  "lotTranslateConsentBody": {
+    "message": "To translate lot titles and descriptions into English, the extension needs one-time access to translate.googleapis.com."
+  },
+  "lotTranslateConsentCancel": {
+    "message": "Cancel"
+  },
+  "lotTranslateConsentGrant": {
+    "message": "Allow"
+  },
+  "lotTranslateConsentTitle": {
+    "message": "Translation permission"
+  },
+  "lotTranslatePermissionDenied": {
+    "message": "Translation permission denied"
+  },
+  "lotTranslateSectionLabel": {
+    "message": "Automatic translation"
+  },
+  "lotTranslateStatusDone": {
+    "message": "Lot translated successfully"
+  },
+  "lotTranslateStatusError": {
+    "message": "Could not translate"
+  },
+  "lotTranslateStatusLoading": {
+    "message": "Translating…"
+  },
+  "lotTranslateValidationMissingBoth": {
+    "message": "Fill in the Russian title and description first"
+  },
+  "lotTranslateValidationMissingDesc": {
+    "message": "Fill in the Russian lot description first"
+  },
+  "lotTranslateValidationMissingTitle": {
+    "message": "Fill in the Russian lot title first"
+  },
+  "messages": {
+    "message": "Messages"
+  },
+  "nicknameColorDescription": {
+    "message": "Pick a style for your nickname - every extension user sees it across FunPay, on every page."
+  },
+  "nicknameColorHiddenBlocked": {
+    "message": "Nickname styles are hidden - turn \"Hide nickname styles\" off to change your style."
+  },
+  "nicknameColorHideDesc": {
+    "message": "Don't show other users' public nickname styles anywhere except on their profile pages. Your own nickname style will be set to standard for all users."
+  },
+  "nicknameColorHideNeedCommunity": {
+    "message": "Hiding nickname styles is available with a Community status"
+  },
+  "nicknameColorHideTitle": {
+    "message": "Hide nickname styles"
+  },
+  "nicknameColorLinkFirst": {
+    "message": "Link your FunPay account first in the Account section"
+  },
+  "nicknameColorLoading": {
+    "message": "Loading…"
+  },
+  "nicknameColorNeedCommunity": {
+    "message": "Public nickname style is available with a Community status"
+  },
+  "nicknameColorNeedPremium": {
+    "message": "Premium nickname styles are available with a Premium status"
+  },
+  "nicknameColorNeedPro": {
+    "message": "The orange nickname style is available with a Pro status"
+  },
+  "nicknameColorNone": {
+    "message": "Standard"
+  },
+  "nicknameColorOpenCustomization": {
+    "message": "Open customization"
+  },
+  "nicknameColorOrange": {
+    "message": "Orange gradient"
+  },
+  "nicknameColorOrangeLocked": {
+    "message": "The orange gradient requires Pro"
+  },
+  "nicknameColorPencilTitle": {
+    "message": "Change nickname style"
+  },
+  "nicknameColorPreviewFallback": {
+    "message": "Your nickname"
+  },
+  "nicknameColorProRequired": {
+    "message": "The orange gradient requires a Pro status"
+  },
+  "nicknameColorPurple": {
+    "message": "Purple gradient"
+  },
+  "nicknameColorSaveFailed": {
+    "message": "Couldn't save the nickname style"
+  },
+  "nicknameColorSaved": {
+    "message": "Nickname style saved"
+  },
+  "nicknameColorTitle": {
+    "message": "Public nickname styles"
+  },
+  "nicknameColorUpgrade": {
+    "message": "View plans"
+  },
+  "nicknameStyleColorLocked": {
+    "message": "Colour set by the effect"
+  },
+  "nicknameStyleDiscardButton": {
+    "message": "Cancel"
+  },
+  "nicknameStyleGroupColor": {
+    "message": "Color"
+  },
+  "nicknameStyleGroupEffect": {
+    "message": "Effect"
+  },
+  "nicknameStyleGroupFont": {
+    "message": "Font"
+  },
+  "nicknameStyleRestoreFailed": {
+    "message": "Couldn’t restore the nickname style - press “Save” to try again"
+  },
+  "nicknameStyleRestorePartial": {
+    "message": "Part of the saved style is no longer available - only the available part was restored"
+  },
+  "nicknameStyleRestoreUnavailable": {
+    "message": "The saved nickname style is no longer available"
+  },
+  "nicknameStyleRestored": {
+    "message": "Nickname style restored"
+  },
+  "nicknameStyleSaveButton": {
+    "message": "Save"
+  },
+  "nicknameStyleTierFree": {
+    "message": "Available to all"
+  },
+  "nicknameStyleUnsavedBody": {
+    "message": "You tried on a nickname style but haven’t saved it. Save the changes?"
+  },
+  "nicknameStyleUnsavedNote": {
+    "message": "Style not saved"
+  },
+  "nicknameStyleUnsavedTitle": {
+    "message": "Nickname style not saved"
+  },
+  "offerEditCommissionLabel": {
+    "message": "Section commission"
+  },
+  "orderConfirmReplyDefault": {
+    "message": "Thank you for your purchase!"
+  },
+  "orderConfirmReplyDesc": {
+    "message": "Automatically sends a set message right after a buyer confirms an order. Runs in the background while the browser is open."
+  },
+  "orderConfirmReplyModalDesc": {
+    "message": "The message is sent once per order confirmation. It defaults to \"Thank you for your purchase!\" and you can change it to anything."
+  },
+  "orderConfirmReplyPlaceholder": {
+    "message": "Thank you for your purchase!"
+  },
+  "orderConfirmReplySave": {
+    "message": "Save"
+  },
+  "orderConfirmReplySaved": {
+    "message": "Saved"
+  },
+  "orderConfirmReplySettings": {
+    "message": "Settings"
+  },
+  "orderConfirmReplyTitle": {
+    "message": "Auto-reply after order confirmation"
+  },
+  "orderConfirmReplyUnsaved": {
+    "message": "Unsaved changes"
+  },
+  "orderConfirmReplyVars": {
+    "message": "Variables: {buyername} - buyer name, {orderid} - order number, {date} - date and time."
+  },
+  "orderIdCopied": {
+    "message": "Order number copied"
+  },
+  "orderIdCopyFailed": {
+    "message": "Failed to copy the order number"
+  },
+  "orderIdCopyHint": {
+    "message": "Click to copy the order number"
+  },
+  "orderSoundOptionOff": {
+    "message": "Off"
+  },
+  "pendingUnlockReady": {
+    "message": "Your subscription changed - the feature is available. Reload the page if you still cannot see it."
+  },
+  "position": {
+    "message": "Position"
+  },
+  "positionLimitWarning": {
+    "message": "You cannot create more than 10 elements with positions 'Above input field' and 'Bottom right from the chat column'."
+  },
+  "positionOptionAbove": {
+    "message": "Above input field"
+  },
+  "positionOptionSidebar": {
+    "message": "Bottom right from chat column"
+  },
+  "positionOptionSlash": {
+    "message": "Dropdown on /"
+  },
+  "priceLabelBuyer": {
+    "message": "(for buyer)"
+  },
+  "priceLabelSeller": {
+    "message": "(for seller)"
+  },
+  "privacyModeOff": {
+    "message": "Privacy mode off"
+  },
+  "privacyModeOn": {
+    "message": "Privacy mode on"
+  },
+  "profileDescriptionAdd": {
+    "message": "Add description"
+  },
+  "profileDescriptionCancel": {
+    "message": "Cancel"
+  },
+  "profileDescriptionContactBlocked": {
+    "message": "Sharing contact info (Telegram, email, phone, social media, etc.) is against FunPay rules and can get your account banned. Remove contacts from the description."
+  },
+  "profileDescriptionEditTitle": {
+    "message": "Edit description"
+  },
+  "profileDescriptionError": {
+    "message": "Could not save the description"
+  },
+  "profileDescriptionHeading": {
+    "message": "Description"
+  },
+  "profileDescriptionLinkFirst": {
+    "message": "Link your FunPay account on the Lite Bot page first"
+  },
+  "profileDescriptionPlaceholder": {
+    "message": "Tell others about yourself - this description is visible to all extension users."
+  },
+  "profileDescriptionProhibited": {
+    "message": "Prohibited content (drugs, pornography) is against FunPay rules and can get your account banned. Remove the prohibited content from the description."
+  },
+  "profileDescriptionSave": {
+    "message": "Save"
+  },
+  "profileDescriptionSaved": {
+    "message": "Description saved"
+  },
+  "purchases": {
+    "message": "Purchases"
+  },
+  "quickCopyOrderId": {
+    "message": "Copy order number"
+  },
+  "quickCopyOrderIdDesc": {
+    "message": "On the order page, adds a copy icon - click it to copy the order number."
+  },
+  "raiseAllBusy": {
+    "message": "Raising…"
+  },
+  "raiseAllButton": {
+    "message": "Raise all offers"
+  },
+  "raiseAllCancel": {
+    "message": "Cancel"
+  },
+  "raiseAllDone": {
+    "message": "Done"
+  },
+  "raiseAllError": {
+    "message": "error"
+  },
+  "raiseAllNone": {
+    "message": "No offers to raise"
+  },
+  "raiseAllRaised": {
+    "message": "raised"
+  },
+  "raiseAllSection": {
+    "message": "Section"
+  },
+  "raiseAllStarted": {
+    "message": "Raising started…"
+  },
+  "raiseAllStopped": {
+    "message": "Stopped"
+  },
+  "raiseAllSummary": {
+    "message": "Checked $CHECKED$, raised $RAISED$",
+    "placeholders": {
+      "checked": {
+        "content": "$1",
+        "example": "128"
+      },
+      "raised": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "raiseAllWait": {
+    "message": "not yet"
+  },
+  "raiseAllWillRaise": {
+    "message": "will be raised"
+  },
+  "raiseNotifications": {
+    "message": "Raise notifications"
+  },
+  "raiseNotificationsDesc": {
+    "message": "Show a notification for every successful raise: both for the «Raise all offers» button and for auto-raise. Turn it off if you have a lot of sections."
+  },
+  "raiseResponseHours": {
+    "message": "hour"
+  },
+  "raiseResponseMinutes": {
+    "message": "minute"
+  },
+  "raiseResponseSeconds": {
+    "message": "second"
+  },
+  "resetSettingsConfirm": {
+    "message": "Are you sure you want to reset settings?"
+  },
+  "reviewReplyDesc": {
+    "message": "Automatically posts a reply to a buyer's review on your order - a separate text per rating (1-5 stars). Runs in the background while the browser is open."
+  },
+  "reviewReplyModalDesc": {
+    "message": "Set a reply for each rating. A reply is sent only when the received rating has text. An empty field means no reply for that rating."
+  },
+  "reviewReplyPlaceholder": {
+    "message": "Thank you for your review and rating!"
+  },
+  "reviewReplySettings": {
+    "message": "Settings"
+  },
+  "reviewReplyTitle": {
+    "message": "Auto-reply to reviews"
+  },
+  "reviewReplyVars": {
+    "message": "Variables: {buyername} - buyer's name, {lotname} - lot name, {orderid} - order number, {stars} - rating, {date} - date and time."
+  },
+  "reviewsRatingLimitsButton": {
+    "message": "View rating restrictions"
+  },
+  "reviewsRatingLimitsDesc": {
+    "message": "Information about the account's rating restrictions"
+  },
+  "sales": {
+    "message": "Sales"
+  },
+  "salesMonthApril": {
+    "message": "April"
+  },
+  "salesMonthAugust": {
+    "message": "August"
+  },
+  "salesMonthDecember": {
+    "message": "December"
+  },
+  "salesMonthFebruary": {
+    "message": "February"
+  },
+  "salesMonthJanuary": {
+    "message": "January"
+  },
+  "salesMonthJuly": {
+    "message": "July"
+  },
+  "salesMonthJune": {
+    "message": "June"
+  },
+  "salesMonthMarch": {
+    "message": "March"
+  },
+  "salesMonthMay": {
+    "message": "May"
+  },
+  "salesMonthNovember": {
+    "message": "November"
+  },
+  "salesMonthOctober": {
+    "message": "October"
+  },
+  "salesMonthSeptember": {
+    "message": "September"
+  },
+  "secretChats": {
+    "message": "👀 Secret chats"
+  },
+  "sectionCommissionLabel": {
+    "message": "Commission:"
+  },
+  "settingCustomNotification": {
+    "message": "Custom notification sound"
+  },
+  "settingCustomNotificationDesc": {
+    "message": "Replaces the loud chat notification sound to the selected one."
+  },
+  "settingCustomNotifyChooseFile": {
+    "message": "Choose MP3…"
+  },
+  "settingCustomNotifyNotMp3": {
+    "message": "Pick an MP3 file."
+  },
+  "settingCustomNotifyTooLarge": {
+    "message": "File is too large (max 1 MB)."
+  },
+  "settingExactPrice": {
+    "message": "Exact price"
+  },
+  "settingExactPriceDesc": {
+    "message": "Adds fields to the lot editing window for entering the price displayed for both the seller and the buyer."
+  },
+  "settingNotifications": {
+    "message": "Notifications"
+  },
+  "settingOfferAutoRaise": {
+    "message": "Auto-raise offers"
+  },
+  "settingOfferAutoRaiseDesc": {
+    "message": "Automatically raises all your lots. Do not close your browser to work."
+  },
+  "settingOffers": {
+    "message": "Offers"
+  },
+  "settingOrderSound": {
+    "message": "Custom sound for a new order"
+  },
+  "settingOrderSoundDesc": {
+    "message": "Plays your chosen sound when you get a new order, even when no FunPay tab is open. Keep your browser running."
+  },
+  "settingOther": {
+    "message": "Other"
+  },
+  "settingReset": {
+    "message": "♻️ Reset"
+  },
+  "settingTheme": {
+    "message": "Theme"
+  },
+  "settingThemeChoice": {
+    "message": "Theme picker"
+  },
+  "settingThemeChooseImage": {
+    "message": "Choose image…"
+  },
+  "settingThemeCustomBackground": {
+    "message": "Custom background image"
+  },
+  "settingThemeCustomBackgroundDesc": {
+    "message": "You can set a custom background image for the Firewatch and Red Moon themes."
+  },
+  "settingThemeCustomBackgroundDim": {
+    "message": "Background dim"
+  },
+  "settingThemeCustomBackgroundNotImage": {
+    "message": "Pick an image file (PNG / JPEG)."
+  },
+  "settingThemeCustomBackgroundOn": {
+    "message": "Custom image is set."
+  },
+  "settingThemeCustomBackgroundTooLarge": {
+    "message": "Image is too large even after resize. Try a smaller one."
+  },
+  "settingThemeCustomBackgroundTooSmall": {
+    "message": "This image is smaller than your screen. Pick a larger one."
+  },
+  "settingThemeDark": {
+    "message": "Dark"
+  },
+  "settingThemeFirewatch": {
+    "message": "Firewatch"
+  },
+  "settingThemeLight": {
+    "message": "Light"
+  },
+  "settingThemeRemoveImage": {
+    "message": "Remove"
+  },
+  "settingViewSellersPromo": {
+    "message": "Display promo-lot icons"
+  },
+  "settingViewSellersPromoDesc": {
+    "message": "Displays icons of all promotional lots in the offer table, even hidden ones."
+  },
+  "settingsCategoryAccount": {
+    "message": "Account"
+  },
+  "settingsCategoryApi": {
+    "message": "API"
+  },
+  "settingsCategoryChangelog": {
+    "message": "Changelog"
+  },
+  "settingsCategoryCustomization": {
+    "message": "Customization"
+  },
+  "settingsCategoryInfo": {
+    "message": "Info"
+  },
+  "settingsCategoryNotifications": {
+    "message": "Notifications"
+  },
+  "settingsCategoryReviews": {
+    "message": "Reviews"
+  },
+  "settingsChannelLinkTitle": {
+    "message": "Secret FunPay channel 👀"
+  },
+  "settingsChatLinkTitle": {
+    "message": "Secret chat of sellers 🕵"
+  },
+  "settingsDiscordLinkTitle": {
+    "message": "Secret Discord server 👾"
+  },
+  "settingsFastMessages": {
+    "message": "Fast Messages"
+  },
+  "settingsFastMessagesDesc": {
+    "message": "Type / (slash) in chat to quickly send pre-written messages."
+  },
+  "settingsHelpLinkTitle": {
+    "message": "Report a bug / Order development ⚒️"
+  },
+  "settingsHiddenPaywallsCleared": {
+    "message": "Done, the hidden features are shown again."
+  },
+  "settingsHiddenPaywallsCount": {
+    "message": "Features hidden one by one: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "settingsHiddenPaywallsReset": {
+    "message": "Show them again"
+  },
+  "settingsHideBalance": {
+    "message": "Hide balance display"
+  },
+  "settingsHideBalanceDesc": {
+    "message": "It can be useful when you need to share the screen, but do not want to show the account balance."
+  },
+  "settingsHideLockedFeatures": {
+    "message": "Hide unavailable features"
+  },
+  "settingsHideLockedFeaturesDesc": {
+    "message": "Extension buttons and blocks your plan does not cover simply will not appear on FunPay pages."
+  },
+  "settingsNotSaved": {
+    "message": "❌ Failed to save"
+  },
+  "settingsPrivacyMode": {
+    "message": "Privacy mode"
+  },
+  "settingsPrivacyModeDesc": {
+    "message": "Blurs your nickname, the other person’s nickname, your balance and order numbers, so you can screenshot a page without painting over anything. Hover a blurred spot to read it."
+  },
+  "settingsReset": {
+    "message": "Reset settings"
+  },
+  "settingsReviewButton": {
+    "message": "Leave a review"
+  },
+  "settingsReviewTitle": {
+    "message": "Your review will only take a minute, but it is priceless for us! ✨"
+  },
+  "settingsSaved": {
+    "message": "✔️ Saved"
+  },
+  "showFinancesStats": {
+    "message": "Finance statistics"
+  },
+  "showFinancesStatsDesc": {
+    "message": "On the balance page (/account/balance) shows statistics over your operations: income, expenses, net flow, a per-type breakdown and a chart."
+  },
+  "showPurchasesStats": {
+    "message": "Display purchases statistics"
+  },
+  "showPurchasesStatsDesc": {
+    "message": "Adds detailed statistics to the Purchases page."
+  },
+  "showRealLotPrices": {
+    "message": "Real lot prices"
+  },
+  "showRealLotPricesDesc": {
+    "message": "Under each lot's price in the section table, shows the real price: the amount without FunPay commission and payment-system fees (what the seller actually receives)."
+  },
+  "showSalesStats": {
+    "message": "Display sales statistics"
+  },
+  "showSalesStatsDesc": {
+    "message": "Adds detailed statistics to the Sales page."
+  },
+  "showSectionCommission": {
+    "message": "Display section commission"
+  },
+  "showSectionCommissionDesc": {
+    "message": "Shows the FunPay commission percentage for the section next to the heading on your offers page."
+  },
+  "showUnconfirmedSales": {
+    "message": "Copy ID of unconfirmed sales"
+  },
+  "showUnconfirmedSalesDesc": {
+    "message": "Adds a «Copy unconfirmed orders» button to the Sales page: the numbers of orders paid but not yet confirmed."
+  },
+  "socialLinkDiscord": {
+    "message": "https://dsc.gg/funpaycom"
+  },
+  "socialLinkTelegram": {
+    "message": "https://t.me/fplite"
+  },
+  "stats24Hours": {
+    "message": "24 Hours"
+  },
+  "stats30Days": {
+    "message": "Month"
+  },
+  "stats365Days": {
+    "message": "Year"
+  },
+  "stats7Days": {
+    "message": "Week"
+  },
+  "statsAverageSalePrice": {
+    "message": "Average Sale Price"
+  },
+  "statsCancelButton": {
+    "message": "Cancel"
+  },
+  "statsCancelling": {
+    "message": "Cancelling…"
+  },
+  "statsCategoryOther": {
+    "message": "Other"
+  },
+  "statsCustomPeriod": {
+    "message": "Custom date"
+  },
+  "statsCustomPeriodApply": {
+    "message": "Apply"
+  },
+  "statsCustomPeriodInvalid": {
+    "message": "Enter both dates as DD.MM.YYYY"
+  },
+  "statsCustomPeriodOrder": {
+    "message": "The start date is after the end date"
+  },
+  "statsCustomPeriodTitle": {
+    "message": "Choose a period"
+  },
+  "statsDetailOrdersSuffix": {
+    "message": "ord."
+  },
+  "statsDetailShowMore": {
+    "message": "Show more"
+  },
+  "statsDetailTimesSuffix": {
+    "message": "sold"
+  },
+  "statsDetailTopBuyers": {
+    "message": "Top buyers"
+  },
+  "statsDetailTopCategories": {
+    "message": "Top categories"
+  },
+  "statsDetailTopProducts": {
+    "message": "Top products"
+  },
+  "statsDetailTopSellers": {
+    "message": "Top sellers"
+  },
+  "statsExportButton": {
+    "message": "Export"
+  },
+  "statsExportButtonTitle": {
+    "message": "Export the archive…"
+  },
+  "statsHeader": {
+    "message": "Statistics"
+  },
+  "statsHighestPurchase": {
+    "message": "Highest purchase"
+  },
+  "statsHighestSale": {
+    "message": "Highest Sale"
+  },
+  "statsInfoBought": {
+    "message": "Bought:"
+  },
+  "statsInfoOrders": {
+    "message": "Orders:"
+  },
+  "statsInfoPeriod": {
+    "message": "Period:"
+  },
+  "statsInfoSold": {
+    "message": "Sold:"
+  },
+  "statsLockedCharts": {
+    "message": "Charts are available with"
+  },
+  "statsLockedDetailed": {
+    "message": "Detailed stats are available with"
+  },
+  "statsLockedDiagrams": {
+    "message": "Diagrams are available with"
+  },
+  "statsOrdersClosed": {
+    "message": "Closed"
+  },
+  "statsPendingConfirmation": {
+    "message": "Pending"
+  },
+  "statsPopularCategory": {
+    "message": "Most Popular Category"
+  },
+  "statsPopularProduct": {
+    "message": "Most Popular Product"
+  },
+  "statsPurchasesAveragePrice": {
+    "message": "Average price"
+  },
+  "statsPurchasesHeader": {
+    "message": "Purchases"
+  },
+  "statsPurchasesTotalOrders": {
+    "message": "Total purchases"
+  },
+  "statsPurchasesTotalSpent": {
+    "message": "Total spent"
+  },
+  "statsRefreshAction": {
+    "message": "Refresh"
+  },
+  "statsRefreshAll": {
+    "message": "All orders (full reload)"
+  },
+  "statsRefreshCustom": {
+    "message": "Custom amount"
+  },
+  "statsRefreshCustomHint": {
+    "message": "Enter how many of the newest orders to load."
+  },
+  "statsRefreshLastN": {
+    "message": "Last $COUNT$ orders",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "statsRefreshPartialHint": {
+    "message": "The newest $COUNT$ orders will be downloaded again. Older ones stay in the archive untouched.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "statsResetConfirmAction": {
+    "message": "Clear and refresh"
+  },
+  "statsResetConfirmMessage": {
+    "message": "The local cache will be wiped and rebuilt from FunPay. On a large archive this can take a couple of minutes."
+  },
+  "statsResetConfirmTitle": {
+    "message": "Refresh archive?"
+  },
+  "statsReturns": {
+    "message": "Returns"
+  },
+  "statsTabCards": {
+    "message": "Cards"
+  },
+  "statsTabCharts": {
+    "message": "Charts"
+  },
+  "statsTabDetailed": {
+    "message": "Top lists"
+  },
+  "statsTabDiagrams": {
+    "message": "Diagrams"
+  },
+  "statsTabFull": {
+    "message": "All data"
+  },
+  "statsTabNumbers": {
+    "message": "Statistics"
+  },
+  "statsToday": {
+    "message": "Today"
+  },
+  "statsTopCustomer": {
+    "message": "Top Customer"
+  },
+  "statsTopSeller": {
+    "message": "Top seller"
+  },
+  "statsTotalOrders": {
+    "message": "Total Orders"
+  },
+  "statsTotalTime": {
+    "message": "All Time"
+  },
+  "statsTotalrevenue": {
+    "message": "Total Revenue"
+  },
+  "statsUniqueCustomers": {
+    "message": "Unique Customers"
+  },
+  "statsUniqueSellers": {
+    "message": "Unique sellers"
+  },
+  "statsUpdateButton": {
+    "message": "Update Data"
+  },
+  "statsUpdateButtonUpdating": {
+    "message": "Updating..."
+  },
+  "statsUpdatingOf": {
+    "message": "of"
+  },
+  "statsUpdatingOrders": {
+    "message": "orders fetched"
+  },
+  "statsUpdatingTitle": {
+    "message": "Updating data…"
+  },
+  "statsYesterday": {
+    "message": "Yesterday"
+  },
+  "supportConfirmAddToList": {
+    "message": "Add to confirmation list"
+  },
+  "supportConfirmAdded": {
+    "message": "Order added to the confirmation list. Orders in the list: $COUNT$. Send the list from the My sales page.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "supportConfirmListButton": {
+    "message": "Send confirmation list ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "supportConfirmMaybeSentAt": {
+    "message": "Ticket possibly sent $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "10/09, 14:05"
+      }
+    }
+  },
+  "supportConfirmRemoveFromList": {
+    "message": "Remove from confirmation list"
+  },
+  "supportConfirmRemoved": {
+    "message": "Order removed from the confirmation list."
+  },
+  "supportConfirmSend": {
+    "message": "Send for confirmation"
+  },
+  "supportConfirmSentAt": {
+    "message": "Ticket sent $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "10/09, 14:05"
+      }
+    }
+  },
+  "supportConfirmTickets": {
+    "message": "Support tickets to confirm orders"
+  },
+  "supportConfirmTicketsDesc": {
+    "message": "If a buyer doesn't confirm an order, send a FunPay support ticket with a button on the order page - right away or as a list from the My sales page."
+  },
+  "supportTicketChecking": {
+    "message": "Checking which orders are still waiting for confirmation…"
+  },
+  "supportTicketErrAccount": {
+    "message": "FunPay support is logged in as $SUPPORT$, but on FunPay you are $FUNPAY$. The ticket was not sent. Open support, log out there and try again.",
+    "placeholders": {
+      "funpay": {
+        "content": "$2",
+        "example": "MaxQV"
+      },
+      "support": {
+        "content": "$1",
+        "example": "OldNick"
+      }
+    }
+  },
+  "supportTicketErrBusy": {
+    "message": "A ticket is already being sent. Please wait for the result."
+  },
+  "supportTicketErrCheck": {
+    "message": "Could not check the orders on FunPay. Check your connection and try again."
+  },
+  "supportTicketErrCheckLogin": {
+    "message": "It looks like you are logged out of FunPay. Log in and try again."
+  },
+  "supportTicketErrForm": {
+    "message": "The FunPay support form has changed, so the extension sent nothing. Please create the ticket manually."
+  },
+  "supportTicketErrGeneric": {
+    "message": "Could not send the ticket. Try again."
+  },
+  "supportTicketErrLogin": {
+    "message": "Could not open FunPay support. Make sure you are logged in to FunPay and try again."
+  },
+  "supportTicketErrNetwork": {
+    "message": "Could not reach FunPay support. The ticket was not sent. Please try again."
+  },
+  "supportTicketErrRejected": {
+    "message": "FunPay support did not accept the ticket: $REASON$",
+    "placeholders": {
+      "reason": {
+        "content": "$1",
+        "example": "HTTP 403"
+      }
+    }
+  },
+  "supportTicketErrUncertain": {
+    "message": "Could not tell whether the ticket was created. Before sending again, open your support tickets and check."
+  },
+  "supportTicketLead": {
+    "message": "Topic: the buyer forgot to confirm the order. Support will read the order chat and confirm the order if the goods were delivered."
+  },
+  "supportTicketMyTickets": {
+    "message": "My tickets"
+  },
+  "supportTicketNewManual": {
+    "message": "Create a ticket manually"
+  },
+  "supportTicketNothing": {
+    "message": "Nothing to send."
+  },
+  "supportTicketOpen": {
+    "message": "Open the ticket"
+  },
+  "supportTicketOpenSupport": {
+    "message": "Open support"
+  },
+  "supportTicketOrders": {
+    "message": "Orders in the ticket"
+  },
+  "supportTicketOverflow": {
+    "message": "One ticket takes up to $MAX$ orders. The other $COUNT$ can go in the next ticket.",
+    "placeholders": {
+      "count": {
+        "content": "$2",
+        "example": "4"
+      },
+      "max": {
+        "content": "$1",
+        "example": "25"
+      }
+    }
+  },
+  "supportTicketRemoveFromList": {
+    "message": "Remove from the list"
+  },
+  "supportTicketRemoveFromTicket": {
+    "message": "Remove from the ticket"
+  },
+  "supportTicketRetry": {
+    "message": "Try again"
+  },
+  "supportTicketSend": {
+    "message": "Send ticket"
+  },
+  "supportTicketSendFromCopy": {
+    "message": "Send to support"
+  },
+  "supportTicketSending": {
+    "message": "Sending the ticket…"
+  },
+  "supportTicketSent": {
+    "message": "Ticket sent. Support will reply in the ticket."
+  },
+  "supportTicketSentToast": {
+    "message": "The FunPay support ticket has been sent."
+  },
+  "supportTicketSkippedNotPaid": {
+    "message": "No longer waiting for confirmation, left out of the ticket: $LIST$",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "#BLPWJF6T"
+      }
+    }
+  },
+  "supportTicketSkippedRecent": {
+    "message": "Already sent to support in the last 24 hours, left out of the ticket: $LIST$",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "#BLPWJF6T (10/09, 14:05)"
+      }
+    }
+  },
+  "supportTicketSkippedUnseen": {
+    "message": "Not found among your unconfirmed sales, left out of the ticket: $LIST$",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "#BLPWJF6T"
+      }
+    }
+  },
+  "supportTicketText": {
+    "message": "Ticket text"
+  },
+  "supportTicketTextMany": {
+    "message": "Hello! The buyers haven't confirmed orders $ORDERS$. The goods were delivered, as the order chats show. Please confirm these orders. Thank you!",
+    "placeholders": {
+      "orders": {
+        "content": "$1",
+        "example": "#BLPWJF6T, #GZSHW9UT"
+      }
+    }
+  },
+  "supportTicketTextOne": {
+    "message": "Hello! The buyer hasn't confirmed order $ORDERS$. The goods were delivered, as the order chat shows. Please confirm the order. Thank you!",
+    "placeholders": {
+      "orders": {
+        "content": "$1",
+        "example": "#BLPWJF6T"
+      }
+    }
+  },
+  "supportTicketTitle": {
+    "message": "FunPay support ticket"
+  },
+  "supportTicketUncertainMark": {
+    "message": "outcome unknown"
+  },
+  "tariffsBasicIncluded": {
+    "message": "Free"
+  },
+  "tariffsBuyButton": {
+    "message": "Buy"
+  },
+  "tariffsBuyFailed": {
+    "message": "Couldn't start checkout. Please try again."
+  },
+  "tariffsBuyOpening": {
+    "message": "Opening checkout…"
+  },
+  "tariffsCurrentPlanLabel": {
+    "message": "Current plan"
+  },
+  "tariffsEmpty": {
+    "message": "No plans available."
+  },
+  "tariffsLoadFailed": {
+    "message": "Failed to load plans ($REASON$)",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "tariffsLoading": {
+    "message": "Loading…"
+  },
+  "tariffsLoginRequired": {
+    "message": "Please sign in first"
+  },
+  "tariffsObtainedLabel": {
+    "message": "Obtained"
+  },
+  "tariffsRenewButton": {
+    "message": "Renew"
+  },
+  "tariffsTitle": {
+    "message": "Status"
+  },
+  "telegramLinkAlreadyLinked": {
+    "message": "Telegram is already linked to your account."
+  },
+  "telegramLinkCodeDesc": {
+    "message": "Use this if Telegram login is blocked in your browser. We'll give you a code to send to the bot."
+  },
+  "telegramLinkCodeError": {
+    "message": "Couldn't get a code. Please try again."
+  },
+  "telegramLinkCodeInstructions": {
+    "message": "Open @FunPayLiteBot and send this code to it."
+  },
+  "telegramLinkCodeOption": {
+    "message": "Link with a code"
+  },
+  "telegramLinkCodeSuccess": {
+    "message": "Telegram linked successfully!"
+  },
+  "telegramLinkCodeWaiting": {
+    "message": "Waiting for confirmation from the bot…"
+  },
+  "telegramLinkCopied": {
+    "message": "Code copied"
+  },
+  "telegramLinkCopy": {
+    "message": "Copy"
+  },
+  "telegramLinkOAuthDesc": {
+    "message": "Authorize in the browser via Telegram. The quickest way if Telegram opens for you."
+  },
+  "telegramLinkOAuthOption": {
+    "message": "Log in with Telegram"
+  },
+  "telegramLinkOpenBot": {
+    "message": "Open the bot"
+  },
+  "telegramLinkTitle": {
+    "message": "Link Telegram"
+  },
+  "telegramLoginCodeButton": {
+    "message": "Log in with a Telegram code"
+  },
+  "telegramLoginCodeDesc": {
+    "message": "If the Telegram page won't open. Send a code to the bot."
+  },
+  "telegramLoginCodeError": {
+    "message": "Couldn't complete the login. Please try again."
+  },
+  "telegramLoginCodeInstructions": {
+    "message": "Open @FunPayLiteBot, send this code, and confirm the login."
+  },
+  "telegramLoginCodeOption": {
+    "message": "Log in with a code"
+  },
+  "telegramLoginCodeSuccess": {
+    "message": "Done! You're logged in."
+  },
+  "telegramLoginCodeTitle": {
+    "message": "Log in with Telegram"
+  },
+  "telegramLoginCodeWaiting": {
+    "message": "Waiting for confirmation in Telegram…"
+  },
+  "telegramLoginOAuthDesc": {
+    "message": "Via the Telegram page (oauth.telegram.org)."
+  },
+  "telegramLoginOAuthOption": {
+    "message": "Standard login"
+  },
+  "transferAbort": {
+    "message": "Stop"
+  },
+  "transferAborting": {
+    "message": "Stopping…"
+  },
+  "transferBadFormat": {
+    "message": "This is not a FunPay Lite Bot lot export file."
+  },
+  "transferBadJson": {
+    "message": "This is not an export file: it could not be read."
+  },
+  "transferCancel": {
+    "message": "Cancel"
+  },
+  "transferCreated": {
+    "message": "Lots created"
+  },
+  "transferCreatedOff": {
+    "message": "Lots from another profile were created switched off - check them before turning them on"
+  },
+  "transferCurrencySkip": {
+    "message": "Skipped because of the file's currency"
+  },
+  "transferDone": {
+    "message": "Done"
+  },
+  "transferEmptyFile": {
+    "message": "The file contains no lots."
+  },
+  "transferExportButton": {
+    "message": "Export lots"
+  },
+  "transferExportForeignButton": {
+    "message": "Export seller's lots"
+  },
+  "transferExportForeignLead": {
+    "message": "Tick the seller's sections you want to save."
+  },
+  "transferExportForeignTitle": {
+    "message": "Export seller's lots"
+  },
+  "transferExportLead": {
+    "message": "Tick the sections you want to export."
+  },
+  "transferExportRateLimited": {
+    "message": "FunPay asked us to slow down - the export stopped. Wait a few minutes and run it again."
+  },
+  "transferExportTitle": {
+    "message": "Export lots to a file"
+  },
+  "transferFailed": {
+    "message": "Could not export"
+  },
+  "transferFindFar": {
+    "message": "Search everywhere (over an hour)"
+  },
+  "transferFindNear": {
+    "message": "Search my games"
+  },
+  "transferFindNote": {
+    "message": "Sections missing? The ones where every lot is switched off do not show on the profile."
+  },
+  "transferHoursShort": {
+    "message": "h"
+  },
+  "transferImportButton": {
+    "message": "Import lots"
+  },
+  "transferImportFailed": {
+    "message": "Could not import"
+  },
+  "transferImportLead": {
+    "message": "In the file"
+  },
+  "transferImportTitle": {
+    "message": "Import lots from a file"
+  },
+  "transferIncludeDisabled": {
+    "message": "Include switched-off lots"
+  },
+  "transferKeepOpenShort": {
+    "message": "Keep the tab open"
+  },
+  "transferKindChips": {
+    "message": "currency"
+  },
+  "transferKindLots": {
+    "message": "lots"
+  },
+  "transferLotLimit": {
+    "message": "the section already holds as many of your lots as FunPay allows - no new ones can be created there"
+  },
+  "transferMinutesShort": {
+    "message": "min"
+  },
+  "transferMissingEnglish": {
+    "message": "FunPay requires an English description the file does not have: export again, and if the original lot has no English text, add it yourself"
+  },
+  "transferNewerFile": {
+    "message": "The file was made by a newer version of the extension. Update the extension."
+  },
+  "transferNoEnglish": {
+    "message": "Without an English version, these will not import where FunPay requires one"
+  },
+  "transferNoRussian": {
+    "message": "Without a Russian version, the import will use the English text"
+  },
+  "transferNothingFound": {
+    "message": "No lots found"
+  },
+  "transferOtherGames": {
+    "message": "Other"
+  },
+  "transferOtherLocalePass": {
+    "message": "second language version"
+  },
+  "transferParamUnplaced": {
+    "message": "Parameter not carried over, the default was left in place"
+  },
+  "transferSaved": {
+    "message": "Lots saved"
+  },
+  "transferSavedChips": {
+    "message": "currency sections"
+  },
+  "transferSearch": {
+    "message": "Search by name"
+  },
+  "transferSearching": {
+    "message": "Looking for sections with your lots"
+  },
+  "transferSectionSkipped": {
+    "message": "section skipped"
+  },
+  "transferSelectAll": {
+    "message": "Select all"
+  },
+  "transferSelected": {
+    "message": "Sections selected"
+  },
+  "transferSkippedDeleted": {
+    "message": "Deleted skipped"
+  },
+  "transferSkippedDisabled": {
+    "message": "Switched-off skipped"
+  },
+  "transferStartExport": {
+    "message": "Export"
+  },
+  "transferStartImport": {
+    "message": "Import"
+  },
+  "transferStopped": {
+    "message": "Stopped"
+  },
+  "transferUnderMinute": {
+    "message": "under a minute"
+  },
+  "transferWarnKeepOpen": {
+    "message": "Keep this tab open and stay on the page while it runs."
+  },
+  "transferWarnPublicOff": {
+    "message": "Switched-off lots are not on the site, so they cannot be in the file. Lots created from such a file are switched off - check them before turning them on."
+  },
+  "transferWarnPublicOnly": {
+    "message": "Another profile can only be read as a buyer sees it: descriptions, price and stock. Auto-delivery goods and the after-payment message are not included - only the lot owner sees those."
+  },
+  "transferWarnSecrets": {
+    "message": "The file will contain your auto-delivery goods, logins and passwords included. Keep it the way you keep a password."
+  },
+  "transferWarnTime": {
+    "message": "This will take about"
+  },
+  "transferWroteChips": {
+    "message": "currency sections"
+  },
+  "trialAlreadyUsed": {
+    "message": "This FunPay account has already had its trial."
+  },
+  "trialClosed": {
+    "message": "The trial isn't available right now. Please try again later."
+  },
+  "trialEndedBody": {
+    "message": "Premium features are off now. Your settings are kept: get Premium and everything works again, with nothing to set up anew."
+  },
+  "trialEndedBuy": {
+    "message": "Get Premium"
+  },
+  "trialEndedLater": {
+    "message": "Not now"
+  },
+  "trialEndedOffLead": {
+    "message": "Switched off:"
+  },
+  "trialEndedOffMore": {
+    "message": "and $N$ more",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "trialEndedOtherPlans": {
+    "message": "Other plans"
+  },
+  "trialEndedTitle": {
+    "message": "Your Premium trial has ended"
+  },
+  "trialEndingToast": {
+    "message": "Your Premium trial ends in $LEFT$. Get Premium to keep everything on - your settings stay.",
+    "placeholders": {
+      "left": {
+        "content": "$1"
+      }
+    }
+  },
+  "trialEndsHours": {
+    "message": "$N$ h",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "trialEndsMinutes": {
+    "message": "$N$ min",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "trialFailed": {
+    "message": "Could not start the trial. Please try again later."
+  },
+  "trialFunpayUnreachable": {
+    "message": "Could not check the account on FunPay. Please try again."
+  },
+  "trialHasPaidPlan": {
+    "message": "The trial is for accounts that have never had a paid plan."
+  },
+  "trialLinkFailed": {
+    "message": "Could not link the FunPay account. Please try again."
+  },
+  "trialNeedsFunpay": {
+    "message": "Sign in to FunPay in this browser to get the trial."
+  },
+  "trialNeedsLogin": {
+    "message": "Sign in to start the trial."
+  },
+  "trialNotEstablished": {
+    "message": "The trial is for sellers with at least one review on FunPay."
+  },
+  "trialOfferBody": {
+    "message": "A gift from us: every feature of the extension is yours for 3 days - use anything you like. No card needed."
+  },
+  "trialOfferLater": {
+    "message": "Not now"
+  },
+  "trialOfferNote": {
+    "message": "The gift is tied to your FunPay account."
+  },
+  "trialOfferStart": {
+    "message": "Get Premium for 3 days"
+  },
+  "trialOfferTitle": {
+    "message": "3 days of Premium, free"
+  },
+  "trialOfferWorking": {
+    "message": "Turning on…"
+  },
+  "trialStartedToast": {
+    "message": "Premium is on for 3 days. Everything is available already."
+  },
+  "unconfirmedOrdersButton": {
+    "message": "Copy unconfirmed orders"
+  },
+  "unconfirmedOrdersClose": {
+    "message": "Close"
+  },
+  "unconfirmedOrdersCopied": {
+    "message": "Copied ✓"
+  },
+  "unconfirmedOrdersCopy": {
+    "message": "Copy"
+  },
+  "unconfirmedOrdersCount": {
+    "message": "Found: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      }
+    }
+  },
+  "unconfirmedOrdersLoading": {
+    "message": "Loading…"
+  },
+  "unconfirmedOrdersStatusError": {
+    "message": "Could not fetch the list"
+  },
+  "unconfirmedOrdersThreshold12": {
+    "message": "Paid >12 hours"
+  },
+  "unconfirmedOrdersThreshold24": {
+    "message": "Paid >24 hours"
+  },
+  "unconfirmedOrdersThreshold48": {
+    "message": "Paid >48 hours"
+  },
+  "unconfirmedOrdersThreshold72": {
+    "message": "Paid >72 hours"
+  },
+  "unconfirmedOrdersThresholdAll": {
+    "message": "All paid"
+  },
+  "unconfirmedSalesTitle": {
+    "message": "Unconfirmed sales"
+  },
+  "updateBannerBody": {
+    "message": "You have $CURRENT$, the current one is $LATEST$.",
+    "placeholders": {
+      "current": {
+        "content": "$1",
+        "example": "2.1.2"
+      },
+      "latest": {
+        "content": "$2",
+        "example": "2.2.0"
+      }
+    }
+  },
+  "updateBannerTitle": {
+    "message": "A new version of the extension is out"
+  },
+  "updateStep1": {
+    "message": "Open the browser's extensions page: chrome://extensions/"
+  },
+  "updateStep2": {
+    "message": "Turn on Developer mode."
+  },
+  "updateStep3": {
+    "message": "Press the \"Update\" button."
+  },
+  "updateStepFirefox1": {
+    "message": "Open the add-ons page: about:addons (Firefox menu → \"Add-ons and themes\")"
+  },
+  "updateStepFirefox2": {
+    "message": "Click the gear icon above the list of extensions."
+  },
+  "updateStepFirefox3": {
+    "message": "Choose \"Check for Updates\"."
+  },
+  "welcomeMessageAddImage": {
+    "message": "Add image"
+  },
+  "welcomeMessageCooldownDesc": {
+    "message": "If the buyer writes again after this time, the message is sent again. 0 - send only once per chat."
+  },
+  "welcomeMessageCooldownLabel": {
+    "message": "Send again after"
+  },
+  "welcomeMessageDesc": {
+    "message": "Automatically sends a preset message to a buyer who writes to you for the first time (or again, after the timeout). Runs in the background while the browser is open."
+  },
+  "welcomeMessageImageFailed": {
+    "message": "Couldn't add the image."
+  },
+  "welcomeMessageImageNotImage": {
+    "message": "Please choose an image."
+  },
+  "welcomeMessageImagesLabel": {
+    "message": "Images (optional)"
+  },
+  "welcomeMessagePlaceholder": {
+    "message": "Hello! Thanks for reaching out, I'll reply shortly."
+  },
+  "welcomeMessageRemoveImage": {
+    "message": "Remove"
+  },
+  "welcomeMessageSettings": {
+    "message": "Settings"
+  },
+  "welcomeMessageTitle": {
+    "message": "Welcome message"
+  },
+  "welcomeMessageUnitDays": {
+    "message": "days"
+  },
+  "welcomeMessageUnitHours": {
+    "message": "hours"
+  },
+  "welcomeMessageVars": {
+    "message": "Variables: {buyername} - buyer's name, {welcome} - time-of-day greeting, {date} - date and time."
+  }
+}

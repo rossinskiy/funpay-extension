@@ -1,0 +1,70 @@
+{
+  "action": {
+    "default_icon": "assets/logo.png"
+  },
+  "background": {
+    "service_worker": "background/b.js"
+  },
+  "content_scripts": [
+    {
+      "css": [
+        "content/static/style.css"
+      ],
+      "js": [
+        "content/t.js",
+        "content/c.js"
+      ],
+      "matches": [
+        "https://funpay.com/*",
+        "https://*.funpay.com/*"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "content_security_policy": {
+    "object-src": "self",
+    "script-src": "self"
+  },
+  "default_locale": "ru",
+  "description": "__MSG_extDescription__",
+  "homepage_url": "https://funpay.karatel.win",
+  "host_permissions": [
+    "https://funpay.com/*",
+    "https://*.funpay.com/*",
+    "https://funpay.karatel.win/*"
+  ],
+  "icons": {
+    "128": "assets/logo.png"
+  },
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "optional_host_permissions": [
+    "https://translate.googleapis.com/*",
+    "https://sfunpay.com/*"
+  ],
+  "options_page": "content/static/litebotpage/redirect.html",
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "cookies",
+    "offscreen",
+    "alarms",
+    "identity"
+  ],
+  "version": "2.3.5",
+  "web_accessible_resources": [
+    {
+      "extension_ids": [],
+      "matches": [
+        "https://funpay.com/*",
+        "https://*.funpay.com/*"
+      ],
+      "resources": [
+        "assets/*",
+        "style/*",
+        "content/*",
+        "popup/*"
+      ]
+    }
+  ]
+}

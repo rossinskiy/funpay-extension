@@ -1,0 +1,3155 @@
+{
+  "accountIdCopied": {
+    "message": "ID аккаунта скопирован"
+  },
+  "accountIdCopyFailed": {
+    "message": "Не удалось скопировать ID аккаунта"
+  },
+  "accountIdCopyHint": {
+    "message": "Нажмите, чтобы скопировать ID аккаунта"
+  },
+  "accountIdLabel": {
+    "message": "🆔 ID аккаунта"
+  },
+  "accountSignInPrompt": {
+    "message": "Войдите, чтобы управлять аккаунтом и статусом."
+  },
+  "accountSubscriptionBasic": {
+    "message": "Базовый"
+  },
+  "accountSubscriptionExpires": {
+    "message": "Действует до"
+  },
+  "accountSubscriptionLifetime": {
+    "message": "Бессрочно"
+  },
+  "accountSubscriptionTitle": {
+    "message": "Статус"
+  },
+  "accountSubscriptionTrial": {
+    "message": "пробный период"
+  },
+  "add": {
+    "message": "Добавить"
+  },
+  "aiReviewReplyDesc": {
+    "message": "Отвечает на отзыв текстом, который пишет нейросеть по словам самого покупателя, а не заранее заданным шаблоном. Если нейросеть недоступна, отправится ваш шаблон для этой оценки. Работает в фоне, пока запущен браузер."
+  },
+  "aiReviewReplyHint": {
+    "message": "До 300 символов. Расход общий с генерацией текста лота, 1000 обращений в месяц."
+  },
+  "aiReviewReplyModalDesc": {
+    "message": "Ответ отправляется публично от вашего имени, поэтому нейросеть не обещает возвраты и скидки, не признаёт вину и не оставляет контактов вне FunPay. Если ответ не пройдёт проверку, отправится ваш шаблон из «Автоответа на отзывы»."
+  },
+  "aiReviewReplyNoteLabel": {
+    "message": "Пожелание к тону ответа"
+  },
+  "aiReviewReplyNotePlaceholder": {
+    "message": "Например: пиши коротко и на «ты», без смайликов"
+  },
+  "aiReviewReplyRatingsLabel": {
+    "message": "На какие оценки отвечать"
+  },
+  "aiReviewReplySave": {
+    "message": "Сохранить"
+  },
+  "aiReviewReplySaved": {
+    "message": "Сохранено"
+  },
+  "aiReviewReplySettings": {
+    "message": "Настройки"
+  },
+  "aiReviewReplyTitle": {
+    "message": "ИИ авто-ответ на отзыв покупателя"
+  },
+  "aiReviewReplyUnsaved": {
+    "message": "Изменения не сохранены"
+  },
+  "authAlreadyRegisteredBody": {
+    "message": "На этом провайдере уже зарегистрирован аккаунт. Войти в него?"
+  },
+  "authAlreadyRegisteredConfirm": {
+    "message": "Войти"
+  },
+  "authAlreadyRegisteredSwitchHint": {
+    "message": "Аккаунт уже существует. Перейдите на вкладку «Вход», чтобы войти."
+  },
+  "authAlreadyRegisteredTitle": {
+    "message": "Аккаунт уже существует"
+  },
+  "authCancel": {
+    "message": "Отмена"
+  },
+  "authCannotUnlinkLast": {
+    "message": "Нельзя отвязать единственного провайдера - сначала привяжите другой."
+  },
+  "authLink": {
+    "message": "Привязать"
+  },
+  "authLinkConflict": {
+    "message": "Этот аккаунт $PROVIDER$ уже привязан к другому пользователю.",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "authLinked": {
+    "message": "Привязан"
+  },
+  "authLinkedAccounts": {
+    "message": "Привязанные аккаунты"
+  },
+  "authLogIn": {
+    "message": "Войти"
+  },
+  "authLogOut": {
+    "message": "Выйти"
+  },
+  "authLoggedIn": {
+    "message": "Вход выполнен: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Андрей"
+      }
+    }
+  },
+  "authLoggedOut": {
+    "message": "Вы вышли"
+  },
+  "authLoginFailed": {
+    "message": "Ошибка входа: $REASON$",
+    "placeholders": {
+      "reason": {
+        "content": "$1",
+        "example": "OAUTH_GOOGLE_TOKEN_REJECTED"
+      }
+    }
+  },
+  "authLoginSubtitle": {
+    "message": "Войдите через сервис, через который регистрировались."
+  },
+  "authLoginWith": {
+    "message": "Войти через $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "authNoAccountBody": {
+    "message": "Мы не нашли аккаунт FunPayLiteBot, привязанный к этому провайдеру. Зарегистрировать новый?"
+  },
+  "authNoAccountConfirm": {
+    "message": "Зарегистрировать"
+  },
+  "authNoAccountSwitchHint": {
+    "message": "Аккаунт не найден. Перейдите на вкладку «Регистрация», чтобы создать новый."
+  },
+  "authNoAccountTitle": {
+    "message": "Аккаунт не найден"
+  },
+  "authNotLinked": {
+    "message": "Не привязан"
+  },
+  "authProviderLinked": {
+    "message": "$PROVIDER$ привязан",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "authProviderUnlinked": {
+    "message": "$PROVIDER$ отвязан",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "authRegister": {
+    "message": "Регистрация"
+  },
+  "authRegisterSubtitle": {
+    "message": "Создайте новый аккаунт FunPayLiteBot."
+  },
+  "authRegisterWith": {
+    "message": "Регистрация через $PROVIDER$",
+    "placeholders": {
+      "provider": {
+        "content": "$1"
+      }
+    }
+  },
+  "authRetry": {
+    "message": "Повторить"
+  },
+  "authSessionExpired": {
+    "message": "Сессия истекла. Пожалуйста, войдите заново."
+  },
+  "authTelegramFastLoginUnsupported": {
+    "message": "Быстрый вход через Telegram не возвращает в расширение. Войдите через QR-код или номер телефона."
+  },
+  "authUnlink": {
+    "message": "Отвязать"
+  },
+  "autoReplyAddRule": {
+    "message": "Добавить правило"
+  },
+  "autoReplyColEnabled": {
+    "message": "Вкл"
+  },
+  "autoReplyColKeyword": {
+    "message": "Ключевое слово / фраза"
+  },
+  "autoReplyColMode": {
+    "message": "Режим"
+  },
+  "autoReplyColResponse": {
+    "message": "Ответ"
+  },
+  "autoReplyDesc": {
+    "message": "Автоматически отправляет заданный ответ, когда сообщение покупателя точно совпадает с командой или содержит указанное слово либо фразу. Работает в фоне, пока запущен браузер."
+  },
+  "autoReplyKeywordPlaceholder": {
+    "message": "например: цена"
+  },
+  "autoReplyModalDesc": {
+    "message": "Добавьте правила. Для каждого нового сообщения покупателя срабатывает первое подходящее правило. «Точное совпадение» - сообщение полностью равно ключевому слову; «Содержит» - ключевое слово встречается в сообщении."
+  },
+  "autoReplyModeContains": {
+    "message": "Содержит"
+  },
+  "autoReplyModeExact": {
+    "message": "Точное совпадение"
+  },
+  "autoReplyResponsePlaceholder": {
+    "message": "Текст ответа"
+  },
+  "autoReplySettings": {
+    "message": "Настройки"
+  },
+  "autoReplyTitle": {
+    "message": "Автоответ по ключевым словам"
+  },
+  "autoReplyVars": {
+    "message": "Переменные: {buyername} - имя покупателя, {date} - дата и время."
+  },
+  "autoTranslateModeAuto": {
+    "message": "Переводить автоматически при сохранении"
+  },
+  "autoTranslateModeButton": {
+    "message": "Переводить по нажатию кнопки"
+  },
+  "availableForSubscribers": {
+    "message": "Эта функция доступна только при статусе Community"
+  },
+  "bindMessage": {
+    "message": "Сообщение"
+  },
+  "bindMessagePlaceholder": {
+    "message": "Текст сообщения"
+  },
+  "bindName": {
+    "message": "Название"
+  },
+  "bindNamePlaceholder": {
+    "message": "Короткое название"
+  },
+  "bulkActivate": {
+    "message": "Включить"
+  },
+  "bulkActivatedN": {
+    "message": "включено: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkCancel": {
+    "message": "Прервать"
+  },
+  "bulkCancelled": {
+    "message": "прервано"
+  },
+  "bulkChipsOnly": {
+    "message": "Валютные лоты так не удаляются - обнулите у них количество"
+  },
+  "bulkDeactivate": {
+    "message": "Выключить"
+  },
+  "bulkDeactivatedN": {
+    "message": "выключено: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkDelete": {
+    "message": "Удалить"
+  },
+  "bulkDeleteAsk": {
+    "message": "Будет удалено лотов: $COUNT$. Отменить это будет нельзя.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkDeleteAskChips": {
+    "message": "Будет удалено лотов: $COUNT$. Валютные лоты пропущены - их так удалить нельзя. Отменить это будет нельзя.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkDeleteConfirm": {
+    "message": "Удалить: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkDeleteTitle": {
+    "message": "Удалить выбранные лоты?"
+  },
+  "bulkDeletedN": {
+    "message": "удалено: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkEnter": {
+    "message": "Выбрать лоты"
+  },
+  "bulkExit": {
+    "message": "Готово"
+  },
+  "bulkFailedN": {
+    "message": "не удалось: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkLotEdit": {
+    "message": "Массовое редактирование лотов"
+  },
+  "bulkLotEditDesc": {
+    "message": "На странице ваших предложений и на своей странице профиля появится кнопка «Выбрать лоты»: можно выбрать сразу несколько лотов и включить, выключить, изменить им цену или удалить. В разделе лоты ещё и перетаскиваются мышью - выбранный порядок применяется пересозданием тех лотов, которые переехали."
+  },
+  "bulkNothingSelected": {
+    "message": "Выберите лоты - нажмите на строку"
+  },
+  "bulkOrderApply": {
+    "message": "Применить порядок"
+  },
+  "bulkOrderAsk": {
+    "message": "Будет пересоздано лотов: $COUNT$ из $TOTAL$. У них изменится номер: ссылки на эти лоты в переписках и на сторонних сайтах перестанут работать, а лоты потеряют свой возраст. Товары автовыдачи переносятся. Копия создаётся до удаления оригинала, поэтому лот не потеряется.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "bulkOrderAskAtCap": {
+    "message": "В этом разделе у вас уже столько лотов, сколько разрешает FunPay, поэтому копия лота может не поместиться рядом с оригиналом. Тогда лоты будут пересоздаваться наоборот: сначала удаление, потом создание. Перед удалением все данные лота, включая товары автовыдачи, сохраняются, и если FunPay не даст создать лот заново, его можно будет восстановить. Будет пересоздано лотов: $COUNT$ из $TOTAL$. У них изменится номер, а сами лоты потеряют свой возраст.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "bulkOrderConfirm": {
+    "message": "Пересоздать: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkOrderDone": {
+    "message": "Порядок применён. Пересоздано лотов: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkOrderDuplicate": {
+    "message": "Лот $ID$ сейчас есть в двух экземплярах - лишний можно удалить вручную",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkOrderFailed": {
+    "message": "Порядок применён не полностью"
+  },
+  "bulkOrderHint": {
+    "message": "Потяните строку, чтобы изменить порядок"
+  },
+  "bulkOrderLost": {
+    "message": "Лот «$TITLE$» удалён, а создать его заново FunPay не дал",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkOrderLotLimit": {
+    "message": "В этом разделе у вас уже столько лотов, сколько разрешает FunPay, поэтому копия лота не помещается рядом с оригиналом. Нажмите «Применить порядок» ещё раз - лоты будут пересоздаваться наоборот: сначала удаление, потом создание."
+  },
+  "bulkOrderMovedN": {
+    "message": "Перемещено: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkOrderNothing": {
+    "message": "Порядок уже такой"
+  },
+  "bulkOrderReset": {
+    "message": "Вернуть как было"
+  },
+  "bulkOrderTitle": {
+    "message": "Применить новый порядок?"
+  },
+  "bulkPrice": {
+    "message": "Редактировать цену"
+  },
+  "bulkPriceApply": {
+    "message": "Применить"
+  },
+  "bulkPriceApplyN": {
+    "message": "Применить к $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkPriceChanging": {
+    "message": "Изменится: $COUNT$ из $TOTAL$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "10"
+      },
+      "total": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "bulkPriceLead": {
+    "message": "Применится к выбранным лотам: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkPriceMax": {
+    "message": "Не выше"
+  },
+  "bulkPriceMin": {
+    "message": "Не ниже"
+  },
+  "bulkPriceModeSet": {
+    "message": "Установить"
+  },
+  "bulkPriceMore": {
+    "message": "…и ещё $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkPriceOpDown": {
+    "message": "Уменьшить"
+  },
+  "bulkPriceOpUp": {
+    "message": "Увеличить"
+  },
+  "bulkPricePreview": {
+    "message": "Что получится"
+  },
+  "bulkPriceRound": {
+    "message": "Округлять до целого"
+  },
+  "bulkPriceTitle": {
+    "message": "Изменить цену"
+  },
+  "bulkPriceUnreadable": {
+    "message": "Без предпросмотра: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkPricedN": {
+    "message": "цена изменена: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkRateLimited": {
+    "message": "FunPay попросил притормозить - остановились"
+  },
+  "bulkRestoreAsk": {
+    "message": "Лот «$TITLE$» был удалён при смене порядка и ещё не создан заново. Все его данные, включая товары автовыдачи, сохранены. Создать его сейчас?",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkRestoreConfirm": {
+    "message": "Создать лот"
+  },
+  "bulkRestoreDone": {
+    "message": "Лот «$TITLE$» создан заново. Обновите страницу, чтобы увидеть его в списке.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkRestoreFailed": {
+    "message": "Не получилось создать лот «$TITLE$»: $ERROR$. Данные сохранены - попробуйте позже.",
+    "placeholders": {
+      "error": {
+        "content": "$2"
+      },
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkRestoreForget": {
+    "message": "Забыть"
+  },
+  "bulkRestoreForgetAsk": {
+    "message": "Сохранённые данные лота «$TITLE$» будут удалены, и восстановить его будет нельзя. Если вы уже создали его сами - забудьте. Если нет - оставьте, и мы предложим его снова, когда вы откроете этот раздел.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "bulkRestoreForgetTitle": {
+    "message": "Забыть этот лот?"
+  },
+  "bulkRestoreKeep": {
+    "message": "Оставить"
+  },
+  "bulkRestoreNoRoom": {
+    "message": "в разделе нет свободного места по лимиту FunPay"
+  },
+  "bulkRestoreNotNow": {
+    "message": "Не сейчас"
+  },
+  "bulkRestoreTitle": {
+    "message": "Лот не создан заново"
+  },
+  "bulkSelectAll": {
+    "message": "Все"
+  },
+  "bulkSelectedN": {
+    "message": "Выбрано: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkSkippedN": {
+    "message": "без изменений: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "bulkUnknownN": {
+    "message": "неизвестно: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "calendarMonthSelect": {
+    "message": "Месяц"
+  },
+  "calendarNextMonth": {
+    "message": "Следующий месяц"
+  },
+  "calendarPrevMonth": {
+    "message": "Предыдущий месяц"
+  },
+  "calendarYearSelect": {
+    "message": "Год"
+  },
+  "changelogDesc": {
+    "message": "Список изменений по версиям расширения - новые возможности, улучшения и исправления."
+  },
+  "changelogEmpty": {
+    "message": "Список изменений сейчас недоступен. Все обновления мы анонсируем в Telegram-канале."
+  },
+  "changelogHeading": {
+    "message": "Что изменилось"
+  },
+  "changelogInstalled": {
+    "message": "установлена у вас"
+  },
+  "changelogLoading": {
+    "message": "Загружаем список изменений…"
+  },
+  "changelogTypeAdded": {
+    "message": "Новое"
+  },
+  "changelogTypeFixed": {
+    "message": "Исправлено"
+  },
+  "changelogTypeImproved": {
+    "message": "Улучшено"
+  },
+  "changelogTypeRemoved": {
+    "message": "Убрано"
+  },
+  "chartCategoriesTitle": {
+    "message": "Заказы по категориям"
+  },
+  "chartCurrencySpentTitle": {
+    "message": "Расходы по валютам"
+  },
+  "chartCurrencyTitle": {
+    "message": "Выручка по валютам"
+  },
+  "chartOrdersTitle": {
+    "message": "Заказы по дням, шт."
+  },
+  "chartProfitTitle": {
+    "message": "Выручка по дням"
+  },
+  "chartSpentTitle": {
+    "message": "Расходы по дням"
+  },
+  "chartStatusTitle": {
+    "message": "Заказы по статусам"
+  },
+  "chartsEmpty": {
+    "message": "Нет данных за выбранный период"
+  },
+  "checkSubscription": {
+    "message": "Проверить статус"
+  },
+  "commonClose": {
+    "message": "Закрыть"
+  },
+  "communityActiveBadge": {
+    "message": "Активен"
+  },
+  "communityLinkTelegramFirst": {
+    "message": "Сначала привяжите Telegram в меню пользователя, потом возвращайтесь."
+  },
+  "confirmCancel": {
+    "message": "Отмена"
+  },
+  "confirmOk": {
+    "message": "OK"
+  },
+  "consentPendingHint": {
+    "message": "Подтвердите запрос в окне браузера."
+  },
+  "consentRequestFailed": {
+    "message": "Браузер не дал запросить доступ: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Only permissions specified in the manifest may be requested."
+      }
+    }
+  },
+  "costPriceLabel": {
+    "message": "Себестоимость (необязательно)"
+  },
+  "costPriceNetProfitLabel": {
+    "message": "Чистая прибыль"
+  },
+  "costPriceNoRate": {
+    "message": "нет курса"
+  },
+  "costPriceWithdrawalCommission": {
+    "message": "Комиссия на вывод"
+  },
+  "customNotifyOptionBell": {
+    "message": "Колокольчик"
+  },
+  "customNotifyOptionCashRegister": {
+    "message": "Касса"
+  },
+  "customNotifyOptionChime": {
+    "message": "Перезвон"
+  },
+  "customNotifyOptionCoin": {
+    "message": "Монета"
+  },
+  "customNotifyOptionCustom": {
+    "message": "Свой звук"
+  },
+  "customNotifyOptionDefault": {
+    "message": "По умолчанию"
+  },
+  "customNotifyOptionPop": {
+    "message": "Хлопок"
+  },
+  "customNotifyPreviewTitle": {
+    "message": "Прослушать звук"
+  },
+  "delete": {
+    "message": "Удалить"
+  },
+  "deleteAccountBlocked": {
+    "message": "Пока действует подписка, удалить аккаунт нельзя. Дождитесь окончания её срока."
+  },
+  "deleteAccountButton": {
+    "message": "Удалить аккаунт FunPay Lite Bot"
+  },
+  "deleteAccountConfirmCta": {
+    "message": "Да, удалить"
+  },
+  "deleteAccountConfirmText": {
+    "message": "Аккаунт FunPay Lite Bot будет удалён вместе с историей заказов. Привязанные аккаунты (FunPay, Telegram, Google, VK) будут отвязаны. Расширение продолжит работать, но без входа. Это действие необратимо."
+  },
+  "deleteAccountConfirmTitle": {
+    "message": "Удалить аккаунт FunPay Lite Bot?"
+  },
+  "deleteAccountDone": {
+    "message": "Аккаунт удалён"
+  },
+  "deleteAccountFailed": {
+    "message": "Не удалось удалить аккаунт. Попробуйте позже."
+  },
+  "deleteAccountLabel": {
+    "message": "🗑️ Удаление аккаунта"
+  },
+  "emojiButtonTitle": {
+    "message": "Эмодзи"
+  },
+  "emojiGroupActivities": {
+    "message": "Занятия"
+  },
+  "emojiGroupAnimals": {
+    "message": "Животные и природа"
+  },
+  "emojiGroupFood": {
+    "message": "Еда и напитки"
+  },
+  "emojiGroupObjects": {
+    "message": "Предметы"
+  },
+  "emojiGroupPeople": {
+    "message": "Люди и жесты"
+  },
+  "emojiGroupRecent": {
+    "message": "Недавние"
+  },
+  "emojiGroupSmileys": {
+    "message": "Смайлики и эмоции"
+  },
+  "emojiGroupSymbols": {
+    "message": "Символы и флаги"
+  },
+  "emojiGroupTravel": {
+    "message": "Путешествия и места"
+  },
+  "emojiLoadFailed": {
+    "message": "Не получилось загрузить эмодзи"
+  },
+  "emojiNothingFound": {
+    "message": "Ничего не нашлось"
+  },
+  "emojiPanel": {
+    "message": "Панель эмодзи"
+  },
+  "emojiPanelDesc": {
+    "message": "Добавляет панель эмодзи в чаты FunPay."
+  },
+  "emojiSearchPlaceholder": {
+    "message": "Поиск эмодзи"
+  },
+  "enableLotTranslate": {
+    "message": "Перевод лота на английский"
+  },
+  "enableLotTranslateDesc": {
+    "message": "Добавляет на страницу редактирования лота кнопку «Перевести на английский», которая заполняет английское название и описание по русскому оригиналу."
+  },
+  "enabled": {
+    "message": "Включено"
+  },
+  "exportCancel": {
+    "message": "Отмена"
+  },
+  "exportCountLabel": {
+    "message": "Будет экспортировано:"
+  },
+  "exportDatePlaceholder": {
+    "message": "ДД.ММ.ГГГГ"
+  },
+  "exportFailed": {
+    "message": "Не удалось экспортировать: $REASON$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "exportFinancesEnable": {
+    "message": "Экспорт финансов"
+  },
+  "exportFinancesEnableDesc": {
+    "message": "Кнопка экспорта истории операций в Excel / JSON на странице баланса."
+  },
+  "exportFinancesTitle": {
+    "message": "Экспорт финансов"
+  },
+  "exportFormatJson": {
+    "message": "JSON (.json)"
+  },
+  "exportFormatLabel": {
+    "message": "Формат"
+  },
+  "exportFormatXlsx": {
+    "message": "Excel (.xlsx)"
+  },
+  "exportInProgress": {
+    "message": "Экспорт…"
+  },
+  "exportNoData": {
+    "message": "Экспортировать нечего - архив за этот период пуст."
+  },
+  "exportOpenCalendar": {
+    "message": "Открыть календарь"
+  },
+  "exportPurchasesEnable": {
+    "message": "Экспорт покупок"
+  },
+  "exportPurchasesEnableDesc": {
+    "message": "Добавляет кнопку «Экспорт» на страницу Покупки."
+  },
+  "exportPurchasesTitle": {
+    "message": "Экспорт покупок"
+  },
+  "exportRangeAllTime": {
+    "message": "За всё время"
+  },
+  "exportRangeCustom": {
+    "message": "Свои даты"
+  },
+  "exportRangeCustomHint": {
+    "message": "Или укажи свои даты:"
+  },
+  "exportRangeFrom": {
+    "message": "С"
+  },
+  "exportRangeInvalid": {
+    "message": "Выберите даты или поставьте «За всё время»."
+  },
+  "exportRangeLabel": {
+    "message": "Период"
+  },
+  "exportRangeTo": {
+    "message": "По"
+  },
+  "exportSalesEnable": {
+    "message": "Экспорт продаж"
+  },
+  "exportSalesEnableDesc": {
+    "message": "Добавляет кнопку «Экспорт» на страницу Продажи."
+  },
+  "exportSalesTitle": {
+    "message": "Экспорт продаж"
+  },
+  "exportSubmit": {
+    "message": "Экспортировать"
+  },
+  "exportSuccess": {
+    "message": "Экспортировано: $count$ $word$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      },
+      "word": {
+        "content": "$2",
+        "example": "orders"
+      }
+    }
+  },
+  "extDescription": {
+    "message": "FunPay: auto-raise, auto-replies, sales statistics, themes"
+  },
+  "extName": {
+    "message": "FunPay Karatel Lite"
+  },
+  "extSmallName": {
+    "message": "Lite Bot"
+  },
+  "falseSubscriptionCheck": {
+    "message": "Статус не получен"
+  },
+  "fastMessagesSettingsButton": {
+    "message": "Настройки"
+  },
+  "fastMessagesTitle": {
+    "message": "Быстрые сообщения"
+  },
+  "featureGatedAiReviewReply": {
+    "message": "«ИИ авто-ответ на отзыв покупателя» - функция статуса Premium. Получите его, чтобы включить."
+  },
+  "featureGatedAutoReply": {
+    "message": "«Автоответ по ключевым словам» - функция статуса Premium. Получите его, чтобы включить."
+  },
+  "featureGatedBulkLotEdit": {
+    "message": "Массовое редактирование лотов доступно с планом Pro."
+  },
+  "featureGatedCommunityTitle": {
+    "message": "Доступно с Community"
+  },
+  "featureGatedCustomBackgroundMessage": {
+    "message": "Свой фоновый рисунок доступен с тарифом Community."
+  },
+  "featureGatedCustomNotifyMessage": {
+    "message": "Этот звук уведомлений доступен только при статусе Community."
+  },
+  "featureGatedCustomNotifySoundMessage": {
+    "message": "Загрузка своего звука уведомления доступна со статусом Pro."
+  },
+  "featureGatedCustomOrderSoundMessage": {
+    "message": "Свой звук для нового заказа доступен со статусом Pro."
+  },
+  "featureGatedExportMessage": {
+    "message": "Экспорт архива заказов - функция статуса Pro. Получите его, чтобы включить."
+  },
+  "featureGatedFastMessagesMessage": {
+    "message": "«Быстрые сообщения» - функция статуса Community. Получите его, чтобы включить."
+  },
+  "featureGatedFinanceStats": {
+    "message": "«Финансы» (статистика и экспорт) - функция статуса Premium. Получите его, чтобы включить."
+  },
+  "featureGatedHiddenToast": {
+    "message": "Больше не покажем. Вернуть - в настройках расширения, раздел «Кастомизация»."
+  },
+  "featureGatedHideLockedFeatures": {
+    "message": "Скрытие недоступных функций доступно с планом Community."
+  },
+  "featureGatedHideThis": {
+    "message": "Не отображать эту функцию"
+  },
+  "featureGatedLotAiGenerate": {
+    "message": "Заполнение лота нейросетью доступно с планом Pro."
+  },
+  "featureGatedLotClone": {
+    "message": "Клонирование лотов доступно с планом Pro."
+  },
+  "featureGatedLotCostPrice": {
+    "message": "«Себестоимость лотов» - функция статуса Premium. Получите его, чтобы включить."
+  },
+  "featureGatedLotTransfer": {
+    "message": "Экспорт лотов доступен с планом Premium."
+  },
+  "featureGatedLotTranslateMessage": {
+    "message": "Перевод лота на английский - функция статуса Pro. Получите его, чтобы включить."
+  },
+  "featureGatedOpenTariffs": {
+    "message": "Перейти к статусам"
+  },
+  "featureGatedOrderCharts": {
+    "message": "Графики выручки и заказов, диаграммы по категориям и топы покупателей и товаров доступны с планом Pro."
+  },
+  "featureGatedOrderConfirmReply": {
+    "message": "«Автоответ после подтверждения заказа» - функция статуса Premium. Получите его, чтобы включить."
+  },
+  "featureGatedPremiumTitle": {
+    "message": "Доступно с Premium"
+  },
+  "featureGatedPrivacyMode": {
+    "message": "Режим приватности доступен с планом Community."
+  },
+  "featureGatedProTitle": {
+    "message": "Доступно с Pro"
+  },
+  "featureGatedProfileDescriptionMessage": {
+    "message": "Публичное описание профиля доступно со статусом Community."
+  },
+  "featureGatedPurchasesStatsMessage": {
+    "message": "«Статистика покупок» - функция статуса Community. Получите его, чтобы включить."
+  },
+  "featureGatedQuickCopyMessage": {
+    "message": "Копирование номера заказа - функция статуса Community. Получите Community, чтобы включить."
+  },
+  "featureGatedRealLotPricesMessage": {
+    "message": "«Реальные цены лотов» - функция статуса Pro. Получите его, чтобы включить."
+  },
+  "featureGatedReviewReply": {
+    "message": "«Автоответ на отзывы» - функция статуса Premium. Получите его, чтобы включить."
+  },
+  "featureGatedSectionCommissionMessage": {
+    "message": "«Отображение комиссии раздела» - функция статуса Pro. Получите его, чтобы включить."
+  },
+  "featureGatedSupportConfirmTickets": {
+    "message": "Заявки в поддержку на подтверждение заказов - функция статуса Pro. Получите его, чтобы включить."
+  },
+  "featureGatedUnconfirmedOrdersMessage": {
+    "message": "Копирование неподтверждённых заказов - функция статуса Pro. Получите его, чтобы включить."
+  },
+  "featureGatedWelcomeMessage": {
+    "message": "«Приветственное сообщение» - функция статуса Pro. Получите его, чтобы включить."
+  },
+  "finances": {
+    "message": "Финансы"
+  },
+  "financesCardExpense": {
+    "message": "Расходы"
+  },
+  "financesCardIncome": {
+    "message": "Поступления"
+  },
+  "financesCardNet": {
+    "message": "Чистый поток"
+  },
+  "financesCardOps": {
+    "message": "Всего операций"
+  },
+  "financesChartTitle": {
+    "message": "Динамика (поступления / расходы)"
+  },
+  "financesDetailNet": {
+    "message": "Чистый поток по типам"
+  },
+  "financesDiagramCurrency": {
+    "message": "По валютам"
+  },
+  "financesDiagramStatus": {
+    "message": "По статусам"
+  },
+  "financesEmpty": {
+    "message": "Нет данных за период"
+  },
+  "financesExport": {
+    "message": "Экспорт"
+  },
+  "financesStatsTitle": {
+    "message": "Статистика"
+  },
+  "financesStatusCancel": {
+    "message": "Отменено"
+  },
+  "financesStatusComplete": {
+    "message": "Завершено"
+  },
+  "financesStatusWaiting": {
+    "message": "Ожидание"
+  },
+  "financesTopExpense": {
+    "message": "Больше всего расходов"
+  },
+  "financesTopIncome": {
+    "message": "Больше всего поступлений"
+  },
+  "financesTypeOrder": {
+    "message": "Заказы"
+  },
+  "financesTypeOther": {
+    "message": "Другое"
+  },
+  "financesTypePayment": {
+    "message": "Пополнения"
+  },
+  "financesTypeRefund": {
+    "message": "Возвраты"
+  },
+  "financesTypeWithdraw": {
+    "message": "Выводы"
+  },
+  "financesTypeWithdrawCancel": {
+    "message": "Отмены выводов"
+  },
+  "financesTypesTitle": {
+    "message": "По типам операций"
+  },
+  "financesUpdate": {
+    "message": "Обновить"
+  },
+  "financesUpdating": {
+    "message": "Загрузка операций…"
+  },
+  "funPayChannel": {
+    "message": "Канал FunPay Community"
+  },
+  "funPayChat": {
+    "message": "Чат FunPay Community"
+  },
+  "funpayLinkBusyConfirming": {
+    "message": "Подтверждаем привязку…"
+  },
+  "funpayLinkBusyCreating": {
+    "message": "Создаём проверочный лот…"
+  },
+  "funpayLinkBusyStart": {
+    "message": "Подготовка…"
+  },
+  "funpayLinkBusyUnlink": {
+    "message": "Отвязываем…"
+  },
+  "funpayLinkErrCantSell": {
+    "message": "На этом аккаунте FunPay ещё не открыты продажи, поэтому привязать его не получилось. Чтобы открыть продажи, пройдите на FunPay небольшой тест и привяжите номер телефона, а затем попробуйте снова."
+  },
+  "funpayLinkErrCode": {
+    "message": "Проверочный лот не найден, попробуйте ещё раз"
+  },
+  "funpayLinkErrExpired": {
+    "message": "Запрос на привязку истёк, начните заново"
+  },
+  "funpayLinkErrFunpay": {
+    "message": "Не удалось прочитать лот с FunPay, попробуйте ещё раз"
+  },
+  "funpayLinkErrLotFailed": {
+    "message": "Не удалось привязать аккаунт FunPay: не получилось создать проверочный лот. Чаще всего это значит, что на аккаунте ещё не открыты продажи - он ни разу не создавал лот. Чтобы открыть продажи, пройдите на FunPay небольшой тест и привяжите номер телефона, а затем попробуйте снова."
+  },
+  "funpayLinkErrMismatch": {
+    "message": "Лот создан под другим аккаунтом FunPay"
+  },
+  "funpayLinkErrSession": {
+    "message": "Сессия истекла, войдите снова"
+  },
+  "funpayLinkFailed": {
+    "message": "Не удалось привязать аккаунт FunPay"
+  },
+  "funpayLinkSuccess": {
+    "message": "Аккаунт FunPay привязан"
+  },
+  "funpayLinkTitle": {
+    "message": "Аккаунт FunPay"
+  },
+  "funpayUnlinkSuccess": {
+    "message": "Аккаунт FunPay отвязан"
+  },
+  "goldenKeyCopied": {
+    "message": "Ключ скопирован"
+  },
+  "goldenKeyCopy": {
+    "message": "Скопировать"
+  },
+  "goldenKeyCopyFailed": {
+    "message": "Не удалось скопировать - кликните по странице и попробуйте снова."
+  },
+  "goldenKeyDesc": {
+    "message": "Этот ключ хранится в куки FunPay и часто используется внешними приложениями для автоматизации. Он даёт полный доступ к аккаунту - никому его не передавайте."
+  },
+  "goldenKeyHide": {
+    "message": "Скрыть"
+  },
+  "goldenKeyMissing": {
+    "message": "Ключ не найден. Войдите на funpay.com, чтобы он появился."
+  },
+  "goldenKeyRevoke": {
+    "message": "Отозвать"
+  },
+  "goldenKeyRevokeCancel": {
+    "message": "Отмена"
+  },
+  "goldenKeyRevokeConfirmCta": {
+    "message": "Да, отозвать"
+  },
+  "goldenKeyRevokeConfirmText": {
+    "message": "Это удалит сессию FunPay во всех браузерах. Вы будете разлогинены и потребуется войти на funpay.com заново."
+  },
+  "goldenKeyRevokeConfirmTitle": {
+    "message": "Отозвать Golden Key?"
+  },
+  "goldenKeyRevokeFailed": {
+    "message": "Не удалось отозвать ключ. Попробуйте выйти из аккаунта вручную на funpay.com."
+  },
+  "goldenKeyRevoked": {
+    "message": "Golden Key отозван"
+  },
+  "goldenKeyShow": {
+    "message": "Показать"
+  },
+  "goldenKeyTitle": {
+    "message": "Авторизация - Golden Key"
+  },
+  "infoVersionLabel": {
+    "message": "🔖 Версия расширения"
+  },
+  "instantSend": {
+    "message": "Мгновенная отправка"
+  },
+  "linkYourTelegram": {
+    "message": "Привяжите ваш Telegram для проверки статуса"
+  },
+  "lotAiAgain": {
+    "message": "Сгенерировать ещё раз"
+  },
+  "lotAiButton": {
+    "message": "Написать текст лота"
+  },
+  "lotAiErrorBusy": {
+    "message": "Сейчас слишком много запросов. Попробуйте через минуту"
+  },
+  "lotAiErrorFeature": {
+    "message": "Генерация доступна с планом Pro"
+  },
+  "lotAiErrorGeneric": {
+    "message": "Не удалось написать текст. Попробуйте ещё раз"
+  },
+  "lotAiErrorNetwork": {
+    "message": "Нет связи с сервером. Проверьте интернет и попробуйте снова"
+  },
+  "lotAiErrorQuota": {
+    "message": "Вы израсходовали генерации на этот месяц. Лимит обновится первого числа"
+  },
+  "lotAiErrorRejected": {
+    "message": "Текст не прошёл проверку и был отброшен. Нажмите ещё раз или уточните, что продаёте"
+  },
+  "lotAiErrorSession": {
+    "message": "Войдите в аккаунт FunPayLiteBot, чтобы пользоваться генерацией"
+  },
+  "lotAiErrorUnavailable": {
+    "message": "Генерация временно недоступна. Попробуйте позже"
+  },
+  "lotAiFieldDescription": {
+    "message": "Описание"
+  },
+  "lotAiFieldNotWritable": {
+    "message": "В этом разделе поле не редактируется, текст можно скопировать вручную"
+  },
+  "lotAiFieldPaymentMsg": {
+    "message": "Сообщение после оплаты"
+  },
+  "lotAiFieldTitle": {
+    "message": "Название"
+  },
+  "lotAiGenerate": {
+    "message": "Заполнение лота нейросетью"
+  },
+  "lotAiGenerateDesc": {
+    "message": "На форме предложения появится кнопка «Написать текст лота»: нейросеть напишет название, описание и сообщение после оплаты по данным вашего лота. Результат сначала показывается в отдельном окне, в лот ничего не попадает без вашего нажатия."
+  },
+  "lotAiInsert": {
+    "message": "Вставить в лот"
+  },
+  "lotAiInsertNothing": {
+    "message": "В этом разделе нечего заполнять"
+  },
+  "lotAiInserted": {
+    "message": "Текст вставлен. Проверьте и сохраните лот"
+  },
+  "lotAiModalTitle": {
+    "message": "Сгенерировать лот"
+  },
+  "lotAiQuotaLeft": {
+    "message": "Осталось генераций в этом месяце: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "lotAiSectionLabel": {
+    "message": "Заполнение нейросетью"
+  },
+  "lotAiStart": {
+    "message": "Сгенерировать"
+  },
+  "lotAiSubjectLabel": {
+    "message": "Что продаём?"
+  },
+  "lotAiSubjectPlaceholder": {
+    "message": "Например: аккаунт Steam с почтой и 200 играми"
+  },
+  "lotAiTemplateBadUrl": {
+    "message": "Это не похоже на ссылку на лот FunPay. Пример: https://funpay.com/lots/offer?id=12345678"
+  },
+  "lotAiTemplateDesc": {
+    "message": "Откроем этот лот и возьмём его текст как образец стиля. Товар в нём может быть любым - перенимается манера подачи, а не содержание."
+  },
+  "lotAiTemplateFailed": {
+    "message": "Не удалось прочитать лот-шаблон. Проверьте ссылку или уберите её"
+  },
+  "lotAiTemplateLabel": {
+    "message": "Ссылка на лот-шаблон, необязательно"
+  },
+  "lotAiTemplatePlaceholder": {
+    "message": "https://funpay.com/lots/offer?id=…"
+  },
+  "lotAiUndo": {
+    "message": "Вернуть как было"
+  },
+  "lotAiUndone": {
+    "message": "Прежний текст возвращён"
+  },
+  "lotAiWorking": {
+    "message": "Пишем текст, обычно это занимает несколько секунд"
+  },
+  "lotClone": {
+    "message": "Клонирование лотов"
+  },
+  "lotCloneBulkAsk": {
+    "message": "Будет создано лотов: $COUNT$, в тех же разделах, с описанием, параметрами, ценой и картинками продавца. Они появятся у вас выключенными: проверьте их, укажите наличие и включите. Товары автовыдачи не переносятся.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "lotCloneBulkButton": {
+    "message": "Клонировать к себе"
+  },
+  "lotCloneBulkConfirm": {
+    "message": "Клонировать: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "lotCloneBulkDone": {
+    "message": "Новые лоты созданы выключенными: проверьте их у себя и включите."
+  },
+  "lotCloneBulkImagesFailed": {
+    "message": "Не перенеслось картинок: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "lotCloneBulkImagesSkipped": {
+    "message": "Картинки не переносились: нет доступа к sfunpay.com."
+  },
+  "lotCloneBulkTitle": {
+    "message": "Клонировать лоты к себе?"
+  },
+  "lotCloneBulkUnresolved": {
+    "message": "Не удалось выбрать, оставлено по умолчанию: $LIST$.",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "Регион: Европа"
+      }
+    }
+  },
+  "lotCloneBulkWhy": {
+    "message": "Не создано: $LIST$.",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "лот уже снят с продажи"
+      }
+    }
+  },
+  "lotCloneButton": {
+    "message": "Клонировать лот"
+  },
+  "lotCloneDesc": {
+    "message": "Добавляет кнопку «Клонировать лот» на страницу чужого лота, а на чужой профиль - клонирование нескольких лотов сразу. Переносятся описание, параметры, цена и картинки."
+  },
+  "lotCloneDoneN": {
+    "message": "создано: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "lotCloneDraftGone": {
+    "message": "Данные лота для клонирования устарели. Откройте лот ещё раз и нажмите «Клонировать лот»."
+  },
+  "lotCloneErrForbidden": {
+    "message": "в этом разделе вам нельзя продавать"
+  },
+  "lotCloneErrGone": {
+    "message": "лот уже снят с продажи"
+  },
+  "lotCloneErrLimit": {
+    "message": "в разделе нет места по лимиту лотов FunPay"
+  },
+  "lotCloneErrPrice": {
+    "message": "FunPay не показал цену лота"
+  },
+  "lotCloneErrRate": {
+    "message": "FunPay попросил притормозить"
+  },
+  "lotCloneErrUnreadable": {
+    "message": "не получилось прочитать лот"
+  },
+  "lotCloneImagesConsentBody": {
+    "message": "Чтобы перенести картинки, расширению нужен доступ к sfunpay.com - серверу, на котором FunPay хранит картинки лотов. Разрешение спрашивается один раз."
+  },
+  "lotCloneImagesConsentCancel": {
+    "message": "Без картинок"
+  },
+  "lotCloneImagesConsentGrant": {
+    "message": "Разрешить"
+  },
+  "lotCloneImagesConsentTitle": {
+    "message": "Картинки лота"
+  },
+  "lotCloneImagesProgress": {
+    "message": "Картинки: $DONE$ из $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1",
+        "example": "2"
+      },
+      "total": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "lotCloneMissingAmount": {
+    "message": "наличие"
+  },
+  "lotCloneMissingGoods": {
+    "message": "товары автовыдачи"
+  },
+  "lotCloneMissingImages": {
+    "message": "картинки"
+  },
+  "lotCloneNoticeImagesNoAccess": {
+    "message": "Картинки не перенесены: нет доступа к sfunpay.com. Его можно разрешить при следующем клонировании, а картинки этого лота добавьте сами."
+  },
+  "lotCloneNoticeImagesPartial": {
+    "message": "Перенеслись не все картинки: $DONE$ из $TOTAL$. Остальные добавьте сами.",
+    "placeholders": {
+      "done": {
+        "content": "$1",
+        "example": "3"
+      },
+      "total": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "lotCloneNoticeLead": {
+    "message": "Форма заполнена по лоту другого продавца. Проверьте поля и сохраните лот."
+  },
+  "lotCloneNoticeMissing": {
+    "message": "Не переносятся, добавьте сами: $LIST$.",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "наличие, картинки"
+      }
+    }
+  },
+  "lotCloneNoticeNoPrice": {
+    "message": "Цену укажите сами: на странице лота её не было."
+  },
+  "lotCloneNoticeSource": {
+    "message": "Исходный лот"
+  },
+  "lotCloneNoticeUnresolved": {
+    "message": "Не удалось выбрать, укажите сами:"
+  },
+  "lotCloneOtherPass": {
+    "message": "Вторая языковая версия"
+  },
+  "lotCloneSignIn": {
+    "message": "Войдите в аккаунт FunPay, чтобы создать лоты у себя"
+  },
+  "lotCloneUnreadable": {
+    "message": "Не получилось прочитать этот лот"
+  },
+  "lotCostPrice": {
+    "message": "Себестоимость лотов"
+  },
+  "lotCostPriceDesc": {
+    "message": "На странице редактирования лота добавляет поле себестоимости с выбором валюты и показывает чистую прибыль. Себестоимость также попадёт в экспорт заказов. Привязывается к существующим лотам."
+  },
+  "lotManagementForeignTitle": {
+    "message": "Лоты продавца"
+  },
+  "lotManagementHiddenToast": {
+    "message": "Панель управления лотами скрыта. Включить её снова можно в настройках Lite Bot: раздел «$SECTION$», пункт «$SETTING$».",
+    "placeholders": {
+      "section": {
+        "content": "$1",
+        "example": "Предложения"
+      },
+      "setting": {
+        "content": "$2",
+        "example": "Панель управления лотами в профиле"
+      }
+    }
+  },
+  "lotManagementHide": {
+    "message": "Скрыть панель управления лотами"
+  },
+  "lotManagementMenu": {
+    "message": "Ещё"
+  },
+  "lotManagementPanel": {
+    "message": "Панель управления лотами в профиле"
+  },
+  "lotManagementPanelDesc": {
+    "message": "Показывать на профилях FunPay панель «Управление лотами»: поиск лотов на любом профиле, клонирование лотов на чужом, а на вашем - также «Поднять все предложения», экспорт и импорт лотов."
+  },
+  "lotManagementTitle": {
+    "message": "Управление лотами"
+  },
+  "lotSearchClear": {
+    "message": "Очистить"
+  },
+  "lotSearchFound": {
+    "message": "Найдено лотов: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "lotSearchLabel": {
+    "message": "Поиск лотов"
+  },
+  "lotSearchNothing": {
+    "message": "Ничего не найдено"
+  },
+  "lotSearchPlaceholder": {
+    "message": "Поиск лотов: раздел или название"
+  },
+  "lotTransfer": {
+    "message": "Экспорт лотов"
+  },
+  "lotTransferDesc": {
+    "message": "Добавляет на страницу профиля кнопки «Экспорт лотов» и «Импорт лотов»: лоты сохраняются в файл JSON или Excel, а из файла создаются новые."
+  },
+  "lotTranslateAutoFailed": {
+    "message": "Не удалось перевести - лот сохранён без английского текста"
+  },
+  "lotTranslateAutoNoPermission": {
+    "message": "Нет доступа к переводчику. Выдайте его в настройках дополнения или включите автоперевод заново"
+  },
+  "lotTranslateButton": {
+    "message": "Перевести с русского"
+  },
+  "lotTranslateConsentBody": {
+    "message": "Чтобы переводить названия и описания лотов на английский, расширению нужен разовый доступ к translate.googleapis.com."
+  },
+  "lotTranslateConsentCancel": {
+    "message": "Отмена"
+  },
+  "lotTranslateConsentGrant": {
+    "message": "Разрешить"
+  },
+  "lotTranslateConsentTitle": {
+    "message": "Разрешение на перевод"
+  },
+  "lotTranslatePermissionDenied": {
+    "message": "Нет разрешения на перевод"
+  },
+  "lotTranslateSectionLabel": {
+    "message": "Автоматический перевод"
+  },
+  "lotTranslateStatusDone": {
+    "message": "Лот переведён успешно"
+  },
+  "lotTranslateStatusError": {
+    "message": "Не удалось перевести"
+  },
+  "lotTranslateStatusLoading": {
+    "message": "Перевожу…"
+  },
+  "lotTranslateValidationMissingBoth": {
+    "message": "Заполните название и описание лота на русском"
+  },
+  "lotTranslateValidationMissingDesc": {
+    "message": "Заполните описание лота на русском"
+  },
+  "lotTranslateValidationMissingTitle": {
+    "message": "Заполните название лота на русском"
+  },
+  "messages": {
+    "message": "Сообщения"
+  },
+  "nicknameColorDescription": {
+    "message": "Выберите стиль для своего ника - его увидят все пользователи расширения на FunPay, на всех страницах."
+  },
+  "nicknameColorHiddenBlocked": {
+    "message": "Стили ников скрыты - отключите «Скрывать стили ников», чтобы менять свой стиль."
+  },
+  "nicknameColorHideDesc": {
+    "message": "Не показывать публичные стили ников других пользователей нигде, кроме страниц их профилей. Ваш собственный стиль ника при этом станет стандартным для всех пользователей."
+  },
+  "nicknameColorHideNeedCommunity": {
+    "message": "Скрытие стилей ников доступно со статусом Community"
+  },
+  "nicknameColorHideTitle": {
+    "message": "Скрывать стили ников"
+  },
+  "nicknameColorLinkFirst": {
+    "message": "Сначала привяжите аккаунт FunPay в разделе «Аккаунт»"
+  },
+  "nicknameColorLoading": {
+    "message": "Загрузка…"
+  },
+  "nicknameColorNeedCommunity": {
+    "message": "Публичный стиль ника доступен со статусом Community"
+  },
+  "nicknameColorNeedPremium": {
+    "message": "Премиум-стили ника доступны со статусом Premium"
+  },
+  "nicknameColorNeedPro": {
+    "message": "Оранжевый стиль ника доступен со статусом Pro"
+  },
+  "nicknameColorNone": {
+    "message": "Стандартный"
+  },
+  "nicknameColorOpenCustomization": {
+    "message": "Открыть кастомизацию"
+  },
+  "nicknameColorOrange": {
+    "message": "Оранжевый градиент"
+  },
+  "nicknameColorOrangeLocked": {
+    "message": "Оранжевый градиент доступен только с Pro"
+  },
+  "nicknameColorPencilTitle": {
+    "message": "Изменить стиль ника"
+  },
+  "nicknameColorPreviewFallback": {
+    "message": "Ваш ник"
+  },
+  "nicknameColorProRequired": {
+    "message": "Оранжевый градиент доступен только со статусом Pro"
+  },
+  "nicknameColorPurple": {
+    "message": "Фиолетовый градиент"
+  },
+  "nicknameColorSaveFailed": {
+    "message": "Не удалось сохранить стиль ника"
+  },
+  "nicknameColorSaved": {
+    "message": "Стиль ника сохранён"
+  },
+  "nicknameColorTitle": {
+    "message": "Публичные стили ника"
+  },
+  "nicknameColorUpgrade": {
+    "message": "Подробнее о статусах"
+  },
+  "nicknameStyleColorLocked": {
+    "message": "Цвет задаётся эффектом"
+  },
+  "nicknameStyleDiscardButton": {
+    "message": "Отменить"
+  },
+  "nicknameStyleGroupColor": {
+    "message": "Цвет"
+  },
+  "nicknameStyleGroupEffect": {
+    "message": "Эффект"
+  },
+  "nicknameStyleGroupFont": {
+    "message": "Шрифт"
+  },
+  "nicknameStyleRestoreFailed": {
+    "message": "Не удалось восстановить стиль ника - нажмите «Сохранить», чтобы повторить"
+  },
+  "nicknameStyleRestorePartial": {
+    "message": "Часть сохранённого стиля больше недоступна - восстановлено только доступное"
+  },
+  "nicknameStyleRestoreUnavailable": {
+    "message": "Сохранённый стиль ника больше недоступен"
+  },
+  "nicknameStyleRestored": {
+    "message": "Стиль ника восстановлен"
+  },
+  "nicknameStyleSaveButton": {
+    "message": "Сохранить"
+  },
+  "nicknameStyleTierFree": {
+    "message": "Доступно всем"
+  },
+  "nicknameStyleUnsavedBody": {
+    "message": "Вы примерили стиль ника, но не сохранили его. Сохранить изменения?"
+  },
+  "nicknameStyleUnsavedNote": {
+    "message": "Стиль не сохранён"
+  },
+  "nicknameStyleUnsavedTitle": {
+    "message": "Стиль ника не сохранён"
+  },
+  "offerEditCommissionLabel": {
+    "message": "Комиссия раздела"
+  },
+  "orderConfirmReplyDefault": {
+    "message": "Спасибо за покупку!"
+  },
+  "orderConfirmReplyDesc": {
+    "message": "Автоматически отправляет заданное сообщение сразу после того, как покупатель подтвердил выполнение заказа. Работает в фоне, пока запущен браузер."
+  },
+  "orderConfirmReplyModalDesc": {
+    "message": "Сообщение отправляется один раз на каждое подтверждение заказа. По умолчанию стоит «Спасибо за покупку!», текст можно изменить на любой."
+  },
+  "orderConfirmReplyPlaceholder": {
+    "message": "Спасибо за покупку!"
+  },
+  "orderConfirmReplySave": {
+    "message": "Сохранить"
+  },
+  "orderConfirmReplySaved": {
+    "message": "Сохранено"
+  },
+  "orderConfirmReplySettings": {
+    "message": "Настройки"
+  },
+  "orderConfirmReplyTitle": {
+    "message": "Автоответ после подтверждения заказа"
+  },
+  "orderConfirmReplyUnsaved": {
+    "message": "Изменения не сохранены"
+  },
+  "orderConfirmReplyVars": {
+    "message": "Переменные: {buyername} - имя покупателя, {orderid} - номер заказа, {date} - дата и время."
+  },
+  "orderIdCopied": {
+    "message": "Номер заказа скопирован"
+  },
+  "orderIdCopyFailed": {
+    "message": "Не удалось скопировать номер заказа"
+  },
+  "orderIdCopyHint": {
+    "message": "Нажмите, чтобы скопировать номер заказа"
+  },
+  "orderSoundOptionOff": {
+    "message": "Выключено"
+  },
+  "pendingUnlockReady": {
+    "message": "Подписка обновилась - функция доступна. Обновите страницу, если её ещё не видно."
+  },
+  "position": {
+    "message": "Позиция"
+  },
+  "positionLimitWarning": {
+    "message": "Нельзя создавать больше 10 элементов с позициями 'Над полем ввода' и 'Справа внизу в колонке от чата'."
+  },
+  "positionOptionAbove": {
+    "message": "Над полем ввода"
+  },
+  "positionOptionSidebar": {
+    "message": "Справа внизу в колонке от чата"
+  },
+  "positionOptionSlash": {
+    "message": "Выпадающий список при /"
+  },
+  "priceLabelBuyer": {
+    "message": "(для покупателя)"
+  },
+  "priceLabelSeller": {
+    "message": "(для продавца)"
+  },
+  "privacyModeOff": {
+    "message": "Режим приватности выключен"
+  },
+  "privacyModeOn": {
+    "message": "Режим приватности включён"
+  },
+  "profileDescriptionAdd": {
+    "message": "Добавить описание"
+  },
+  "profileDescriptionCancel": {
+    "message": "Отмена"
+  },
+  "profileDescriptionContactBlocked": {
+    "message": "Передача контактных данных (Telegram, почта, телефон, соцсети и т.п.) запрещена правилами FunPay - за это можно получить блокировку аккаунта. Уберите контакты из описания."
+  },
+  "profileDescriptionEditTitle": {
+    "message": "Редактировать описание"
+  },
+  "profileDescriptionError": {
+    "message": "Не удалось сохранить описание"
+  },
+  "profileDescriptionHeading": {
+    "message": "Описание"
+  },
+  "profileDescriptionLinkFirst": {
+    "message": "Сначала привяжите аккаунт FunPay на странице Lite Bot"
+  },
+  "profileDescriptionPlaceholder": {
+    "message": "Расскажите о себе - это описание увидят все пользователи расширения."
+  },
+  "profileDescriptionProhibited": {
+    "message": "Размещение запрещённого контента (наркотические средства, порнография) запрещено правилами FunPay - за это можно получить блокировку аккаунта. Уберите запрещённый контент из описания."
+  },
+  "profileDescriptionSave": {
+    "message": "Сохранить"
+  },
+  "profileDescriptionSaved": {
+    "message": "Описание сохранено"
+  },
+  "purchases": {
+    "message": "Покупки"
+  },
+  "quickCopyOrderId": {
+    "message": "Копирование номера заказа"
+  },
+  "quickCopyOrderIdDesc": {
+    "message": "На странице заказа добавляет иконку копирования - нажмите, чтобы скопировать номер заказа."
+  },
+  "raiseAllBusy": {
+    "message": "Поднимаю…"
+  },
+  "raiseAllButton": {
+    "message": "Поднять все предложения"
+  },
+  "raiseAllCancel": {
+    "message": "Отмена"
+  },
+  "raiseAllDone": {
+    "message": "Готово"
+  },
+  "raiseAllError": {
+    "message": "ошибка"
+  },
+  "raiseAllNone": {
+    "message": "Нет предложений для поднятия"
+  },
+  "raiseAllRaised": {
+    "message": "поднято"
+  },
+  "raiseAllSection": {
+    "message": "Раздел"
+  },
+  "raiseAllStarted": {
+    "message": "Поднятие запущено…"
+  },
+  "raiseAllStopped": {
+    "message": "Остановлено"
+  },
+  "raiseAllSummary": {
+    "message": "Проверено - $CHECKED$, поднято - $RAISED$",
+    "placeholders": {
+      "checked": {
+        "content": "$1",
+        "example": "128"
+      },
+      "raised": {
+        "content": "$2",
+        "example": "12"
+      }
+    }
+  },
+  "raiseAllWait": {
+    "message": "пока рано"
+  },
+  "raiseAllWillRaise": {
+    "message": "будет поднято"
+  },
+  "raiseNotifications": {
+    "message": "Уведомления о поднятии"
+  },
+  "raiseNotificationsDesc": {
+    "message": "Показывать уведомление при каждом успешном поднятии: и для кнопки «Поднять все», и для автоподнятия. Отключите, если разделов очень много."
+  },
+  "raiseResponseHours": {
+    "message": "час"
+  },
+  "raiseResponseMinutes": {
+    "message": "минут"
+  },
+  "raiseResponseSeconds": {
+    "message": "секунд"
+  },
+  "resetSettingsConfirm": {
+    "message": "Вы уверены, что хотите сбросить настройки?"
+  },
+  "reviewReplyDesc": {
+    "message": "Автоматически отправляет заданный ответ на отзыв покупателя к вашему заказу - свой текст для каждой оценки (1-5 звёзд). Работает в фоне, пока запущен браузер."
+  },
+  "reviewReplyModalDesc": {
+    "message": "Задайте ответ для каждой оценки. Ответ отправляется, только когда для полученной оценки задан текст. Пустое поле - не отвечать на эту оценку."
+  },
+  "reviewReplyPlaceholder": {
+    "message": "Спасибо за ваш отзыв и оценку!"
+  },
+  "reviewReplySettings": {
+    "message": "Настройки"
+  },
+  "reviewReplyTitle": {
+    "message": "Автоответ на отзывы"
+  },
+  "reviewReplyVars": {
+    "message": "Переменные: {buyername} - имя покупателя, {lotname} - название лота, {orderid} - номер заказа, {stars} - оценка, {date} - дата и время."
+  },
+  "reviewsRatingLimitsButton": {
+    "message": "Посмотреть ограничения рейтинга"
+  },
+  "reviewsRatingLimitsDesc": {
+    "message": "Информация об ограничении рейтинга для аккаунта"
+  },
+  "sales": {
+    "message": "Продажи"
+  },
+  "salesMonthApril": {
+    "message": "апреля"
+  },
+  "salesMonthAugust": {
+    "message": "августа"
+  },
+  "salesMonthDecember": {
+    "message": "декабря"
+  },
+  "salesMonthFebruary": {
+    "message": "февраля"
+  },
+  "salesMonthJanuary": {
+    "message": "января"
+  },
+  "salesMonthJuly": {
+    "message": "июля"
+  },
+  "salesMonthJune": {
+    "message": "июня"
+  },
+  "salesMonthMarch": {
+    "message": "марта"
+  },
+  "salesMonthMay": {
+    "message": "мая"
+  },
+  "salesMonthNovember": {
+    "message": "ноября"
+  },
+  "salesMonthOctober": {
+    "message": "октября"
+  },
+  "salesMonthSeptember": {
+    "message": "сентября"
+  },
+  "secretChats": {
+    "message": "👀 Секретные чаты"
+  },
+  "sectionCommissionLabel": {
+    "message": "Комиссия:"
+  },
+  "settingCustomNotification": {
+    "message": "Кастомный звук уведомлений"
+  },
+  "settingCustomNotificationDesc": {
+    "message": "Заменяет звук громкого уведомления чата на выбранный."
+  },
+  "settingCustomNotifyChooseFile": {
+    "message": "Выбрать MP3…"
+  },
+  "settingCustomNotifyNotMp3": {
+    "message": "Выберите MP3-файл."
+  },
+  "settingCustomNotifyTooLarge": {
+    "message": "Файл слишком большой (макс. 1 МБ)."
+  },
+  "settingExactPrice": {
+    "message": "Точная цена"
+  },
+  "settingExactPriceDesc": {
+    "message": "Добавляет в окно редактирования лотов поля для ввода цены, отображаемой как для продавца, так и для покупателя."
+  },
+  "settingNotifications": {
+    "message": "Уведомления"
+  },
+  "settingOfferAutoRaise": {
+    "message": "Автоподнятие предложений"
+  },
+  "settingOfferAutoRaiseDesc": {
+    "message": "Автоматически поднимает все ваши лоты. Для работы не закрывайте браузер."
+  },
+  "settingOffers": {
+    "message": "Предложения"
+  },
+  "settingOrderSound": {
+    "message": "Свой звук для нового заказа"
+  },
+  "settingOrderSoundDesc": {
+    "message": "Проигрывает выбранный звук при новом заказе, даже если вкладка FunPay не открыта. Браузер должен быть запущён."
+  },
+  "settingOther": {
+    "message": "Прочее"
+  },
+  "settingReset": {
+    "message": "♻️ Сброс"
+  },
+  "settingTheme": {
+    "message": "Тема"
+  },
+  "settingThemeChoice": {
+    "message": "Выбор темы"
+  },
+  "settingThemeChooseImage": {
+    "message": "Выбрать изображение…"
+  },
+  "settingThemeCustomBackground": {
+    "message": "Своё фоновое изображение"
+  },
+  "settingThemeCustomBackgroundDesc": {
+    "message": "Вы можете установить свой фоновый рисунок для тем Firewatch и Red Moon."
+  },
+  "settingThemeCustomBackgroundDim": {
+    "message": "Затемнение фона"
+  },
+  "settingThemeCustomBackgroundNotImage": {
+    "message": "Выберите изображение (PNG / JPEG)."
+  },
+  "settingThemeCustomBackgroundOn": {
+    "message": "Свой фон задан."
+  },
+  "settingThemeCustomBackgroundTooLarge": {
+    "message": "Изображение слишком большое даже после сжатия. Попробуйте меньше."
+  },
+  "settingThemeCustomBackgroundTooSmall": {
+    "message": "Это изображение меньше вашего экрана. Выберите больше."
+  },
+  "settingThemeDark": {
+    "message": "Тёмная"
+  },
+  "settingThemeFirewatch": {
+    "message": "Firewatch"
+  },
+  "settingThemeLight": {
+    "message": "Светлая"
+  },
+  "settingThemeRemoveImage": {
+    "message": "Убрать"
+  },
+  "settingViewSellersPromo": {
+    "message": "Отображать значки промо-лотов"
+  },
+  "settingViewSellersPromoDesc": {
+    "message": "Отображает все значки промо-лотов в таблице предложений, даже если они скрыты."
+  },
+  "settingsCategoryAccount": {
+    "message": "Аккаунт"
+  },
+  "settingsCategoryApi": {
+    "message": "API"
+  },
+  "settingsCategoryChangelog": {
+    "message": "Обновления"
+  },
+  "settingsCategoryCustomization": {
+    "message": "Кастомизация"
+  },
+  "settingsCategoryInfo": {
+    "message": "Инфо"
+  },
+  "settingsCategoryNotifications": {
+    "message": "Уведомления"
+  },
+  "settingsCategoryReviews": {
+    "message": "Отзывы"
+  },
+  "settingsChannelLinkTitle": {
+    "message": "Секретный канал FunPay 👀"
+  },
+  "settingsChatLinkTitle": {
+    "message": "Секретный чат продавцов 🕵"
+  },
+  "settingsDiscordLinkTitle": {
+    "message": "Секретный сервер Discord 👾"
+  },
+  "settingsFastMessages": {
+    "message": "Быстрые сообщения"
+  },
+  "settingsFastMessagesDesc": {
+    "message": "Напишите / (слэш) в чате, чтобы быстро отправить заранее подготовленные сообщения."
+  },
+  "settingsHelpLinkTitle": {
+    "message": "Сообщить об ошибке / Заказать разработку ⚒️"
+  },
+  "settingsHiddenPaywallsCleared": {
+    "message": "Готово, скрытые функции снова показываются."
+  },
+  "settingsHiddenPaywallsCount": {
+    "message": "Скрыто функций по отдельности: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "settingsHiddenPaywallsReset": {
+    "message": "Показать снова"
+  },
+  "settingsHideBalance": {
+    "message": "Скрыть отображение баланса"
+  },
+  "settingsHideBalanceDesc": {
+    "message": "Бывает полезно, когда нужно продемонстрировать экран, но не хочется показывать баланс аккаунта."
+  },
+  "settingsHideLockedFeatures": {
+    "message": "Скрывать недоступные функции"
+  },
+  "settingsHideLockedFeaturesDesc": {
+    "message": "Кнопки и блоки расширения, которых нет в вашем тарифе, просто не появятся на страницах FunPay."
+  },
+  "settingsNotSaved": {
+    "message": "❌ Не удалось сохранить"
+  },
+  "settingsPrivacyMode": {
+    "message": "Режим приватности"
+  },
+  "settingsPrivacyModeDesc": {
+    "message": "Прячет за размытием ваш ник, ник собеседника, баланс и номера заказов - страницу можно скриншотить, ничего не закрашивая вручную. Наведите курсор на размытое, чтобы прочитать его."
+  },
+  "settingsReset": {
+    "message": "Сбросить настройки"
+  },
+  "settingsReviewButton": {
+    "message": "Оставить отзыв"
+  },
+  "settingsReviewTitle": {
+    "message": "Ваш отзыв займет всего минуту, а для нас он бесценен! ✨"
+  },
+  "settingsSaved": {
+    "message": "✔️ Сохранено"
+  },
+  "showFinancesStats": {
+    "message": "Статистика финансов"
+  },
+  "showFinancesStatsDesc": {
+    "message": "На странице баланса (/account/balance) показывает статистику по операциям: поступления, расходы, чистый поток, разбивку по типам и график."
+  },
+  "showPurchasesStats": {
+    "message": "Отображать статистику покупок"
+  },
+  "showPurchasesStatsDesc": {
+    "message": "Добавляет детальную статистику на страницу Покупки."
+  },
+  "showRealLotPrices": {
+    "message": "Реальные цены лотов"
+  },
+  "showRealLotPricesDesc": {
+    "message": "Под ценой каждого лота в таблице раздела показывает реальную цену: сумму без комиссии FunPay и платёжных систем (сколько фактически получит продавец)."
+  },
+  "showSalesStats": {
+    "message": "Отображать статистику продаж"
+  },
+  "showSalesStatsDesc": {
+    "message": "Добавляет детальную статистику на страницу Продажи."
+  },
+  "showSectionCommission": {
+    "message": "Отображать комиссию раздела"
+  },
+  "showSectionCommissionDesc": {
+    "message": "Показывает процент комиссии FunPay для раздела рядом с заголовком на странице ваших предложений."
+  },
+  "showUnconfirmedSales": {
+    "message": "Копировать ID неподтверждённых продаж"
+  },
+  "showUnconfirmedSalesDesc": {
+    "message": "Добавляет на страницу Продажи кнопку «Скопировать неподтверждённые»: номера заказов, которые оплачены, но ещё не подтверждены."
+  },
+  "socialLinkDiscord": {
+    "message": "https://dsc.gg/funpaycom"
+  },
+  "socialLinkTelegram": {
+    "message": "https://t.me/fplite"
+  },
+  "stats24Hours": {
+    "message": "24 часа"
+  },
+  "stats30Days": {
+    "message": "Месяц"
+  },
+  "stats365Days": {
+    "message": "Год"
+  },
+  "stats7Days": {
+    "message": "Неделя"
+  },
+  "statsAverageSalePrice": {
+    "message": "Средний чек"
+  },
+  "statsCancelButton": {
+    "message": "Отмена"
+  },
+  "statsCancelling": {
+    "message": "Отмена…"
+  },
+  "statsCategoryOther": {
+    "message": "Прочие"
+  },
+  "statsCustomPeriod": {
+    "message": "Своя дата"
+  },
+  "statsCustomPeriodApply": {
+    "message": "Применить"
+  },
+  "statsCustomPeriodInvalid": {
+    "message": "Укажите обе даты в формате ДД.ММ.ГГГГ"
+  },
+  "statsCustomPeriodOrder": {
+    "message": "Начальная дата позже конечной"
+  },
+  "statsCustomPeriodTitle": {
+    "message": "Выберите период"
+  },
+  "statsDetailOrdersSuffix": {
+    "message": "зак."
+  },
+  "statsDetailShowMore": {
+    "message": "Показать ещё"
+  },
+  "statsDetailTimesSuffix": {
+    "message": "раз"
+  },
+  "statsDetailTopBuyers": {
+    "message": "Топ покупателей"
+  },
+  "statsDetailTopCategories": {
+    "message": "Топ категорий"
+  },
+  "statsDetailTopProducts": {
+    "message": "Топ товаров"
+  },
+  "statsDetailTopSellers": {
+    "message": "Топ продавцов"
+  },
+  "statsExportButton": {
+    "message": "Экспорт"
+  },
+  "statsExportButtonTitle": {
+    "message": "Экспортировать архив…"
+  },
+  "statsHeader": {
+    "message": "Статистика"
+  },
+  "statsHighestPurchase": {
+    "message": "Самая дорогая покупка"
+  },
+  "statsHighestSale": {
+    "message": "Самая дорогая продажа"
+  },
+  "statsInfoBought": {
+    "message": "Покупок:"
+  },
+  "statsInfoOrders": {
+    "message": "Заказов:"
+  },
+  "statsInfoPeriod": {
+    "message": "Период:"
+  },
+  "statsInfoSold": {
+    "message": "Продаж:"
+  },
+  "statsLockedCharts": {
+    "message": "Графики доступны со статусом"
+  },
+  "statsLockedDetailed": {
+    "message": "Детальная статистика доступна со статусом"
+  },
+  "statsLockedDiagrams": {
+    "message": "Диаграммы доступны со статусом"
+  },
+  "statsOrdersClosed": {
+    "message": "Закрыто"
+  },
+  "statsPendingConfirmation": {
+    "message": "В ожидании"
+  },
+  "statsPopularCategory": {
+    "message": "Самая популярная категория"
+  },
+  "statsPopularProduct": {
+    "message": "Самый популярный товар"
+  },
+  "statsPurchasesAveragePrice": {
+    "message": "Средняя цена"
+  },
+  "statsPurchasesHeader": {
+    "message": "Статистика"
+  },
+  "statsPurchasesTotalOrders": {
+    "message": "Всего покупок"
+  },
+  "statsPurchasesTotalSpent": {
+    "message": "Общая сумма"
+  },
+  "statsRefreshAction": {
+    "message": "Обновить"
+  },
+  "statsRefreshAll": {
+    "message": "Все заказы (полная перезагрузка)"
+  },
+  "statsRefreshCustom": {
+    "message": "Своё число"
+  },
+  "statsRefreshCustomHint": {
+    "message": "Укажите, сколько последних заказов загрузить."
+  },
+  "statsRefreshLastN": {
+    "message": "Последние $COUNT$ заказов",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "statsRefreshPartialHint": {
+    "message": "Последние $COUNT$ заказов будут загружены заново. Более старые останутся в архиве без изменений.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "500"
+      }
+    }
+  },
+  "statsResetConfirmAction": {
+    "message": "Очистить и обновить"
+  },
+  "statsResetConfirmMessage": {
+    "message": "Локальный кеш будет очищен и заказы загрузятся с FunPay заново. На больших архивах это может занять несколько минут."
+  },
+  "statsResetConfirmTitle": {
+    "message": "Обновить архив?"
+  },
+  "statsReturns": {
+    "message": "Возвраты"
+  },
+  "statsTabCards": {
+    "message": "Карточки"
+  },
+  "statsTabCharts": {
+    "message": "Графики"
+  },
+  "statsTabDetailed": {
+    "message": "ТОП-списки"
+  },
+  "statsTabDiagrams": {
+    "message": "Диаграммы"
+  },
+  "statsTabFull": {
+    "message": "Все данные"
+  },
+  "statsTabNumbers": {
+    "message": "Статистика"
+  },
+  "statsToday": {
+    "message": "Сегодня"
+  },
+  "statsTopCustomer": {
+    "message": "Самый активный покупатель"
+  },
+  "statsTopSeller": {
+    "message": "Топ продавец"
+  },
+  "statsTotalOrders": {
+    "message": "Всего заказов"
+  },
+  "statsTotalTime": {
+    "message": "Всё время"
+  },
+  "statsTotalrevenue": {
+    "message": "Всего заработано"
+  },
+  "statsUniqueCustomers": {
+    "message": "Уникальных покупателей"
+  },
+  "statsUniqueSellers": {
+    "message": "Уникальных продавцов"
+  },
+  "statsUpdateButton": {
+    "message": "Обновить данные"
+  },
+  "statsUpdateButtonUpdating": {
+    "message": "Обновление..."
+  },
+  "statsUpdatingOf": {
+    "message": "из"
+  },
+  "statsUpdatingOrders": {
+    "message": "заказов получено"
+  },
+  "statsUpdatingTitle": {
+    "message": "Обновление данных…"
+  },
+  "statsYesterday": {
+    "message": "Вчера"
+  },
+  "supportConfirmAddToList": {
+    "message": "Добавить в список на подтверждение"
+  },
+  "supportConfirmAdded": {
+    "message": "Заказ добавлен в список на подтверждение. Заказов в списке: $COUNT$. Отправить список можно на странице «Мои продажи».",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "supportConfirmListButton": {
+    "message": "Отправить список на подтверждение ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "supportConfirmMaybeSentAt": {
+    "message": "Заявка, возможно, отправлена $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "10.09, 14:05"
+      }
+    }
+  },
+  "supportConfirmRemoveFromList": {
+    "message": "Убрать из списка на подтверждение"
+  },
+  "supportConfirmRemoved": {
+    "message": "Заказ убран из списка на подтверждение."
+  },
+  "supportConfirmSend": {
+    "message": "Отправить на подтверждение"
+  },
+  "supportConfirmSentAt": {
+    "message": "Заявка отправлена $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1",
+        "example": "10.09, 14:05"
+      }
+    }
+  },
+  "supportConfirmTickets": {
+    "message": "Заявки в поддержку на подтверждение заказов"
+  },
+  "supportConfirmTicketsDesc": {
+    "message": "Если покупатель не подтверждает заказ, отправьте заявку в поддержку FunPay кнопкой на странице заказа - сразу или списком со страницы «Мои продажи»."
+  },
+  "supportTicketChecking": {
+    "message": "Проверяю, какие заказы ещё ждут подтверждения…"
+  },
+  "supportTicketErrAccount": {
+    "message": "Поддержка FunPay открыта под аккаунтом $SUPPORT$, а на FunPay вы сейчас $FUNPAY$. Заявка не отправлена. Откройте поддержку, выйдите из неё и попробуйте снова.",
+    "placeholders": {
+      "funpay": {
+        "content": "$2",
+        "example": "MaxQV"
+      },
+      "support": {
+        "content": "$1",
+        "example": "OldNick"
+      }
+    }
+  },
+  "supportTicketErrBusy": {
+    "message": "Заявка уже отправляется, дождитесь результата."
+  },
+  "supportTicketErrCheck": {
+    "message": "Не удалось проверить заказы на FunPay. Проверьте соединение и попробуйте ещё раз."
+  },
+  "supportTicketErrCheckLogin": {
+    "message": "Похоже, вы вышли из аккаунта FunPay. Войдите и попробуйте ещё раз."
+  },
+  "supportTicketErrForm": {
+    "message": "Форма заявки в поддержке FunPay изменилась, поэтому расширение ничего не отправило. Создайте заявку вручную."
+  },
+  "supportTicketErrGeneric": {
+    "message": "Не удалось отправить заявку. Попробуйте ещё раз."
+  },
+  "supportTicketErrLogin": {
+    "message": "Не удалось открыть поддержку FunPay. Проверьте, что вы вошли в аккаунт FunPay, и попробуйте ещё раз."
+  },
+  "supportTicketErrNetwork": {
+    "message": "Не удалось связаться с поддержкой FunPay. Заявка не отправлена, попробуйте ещё раз."
+  },
+  "supportTicketErrRejected": {
+    "message": "Поддержка FunPay не приняла заявку: $REASON$",
+    "placeholders": {
+      "reason": {
+        "content": "$1",
+        "example": "HTTP 403"
+      }
+    }
+  },
+  "supportTicketErrUncertain": {
+    "message": "Не удалось узнать, создана ли заявка. Прежде чем отправлять снова, откройте свои заявки в поддержке и проверьте."
+  },
+  "supportTicketLead": {
+    "message": "Тема заявки: «Покупатель забыл подтвердить заказ». Поддержка проверит переписку в чате заказа и подтвердит его, если товар передан."
+  },
+  "supportTicketMyTickets": {
+    "message": "Мои заявки"
+  },
+  "supportTicketNewManual": {
+    "message": "Создать заявку вручную"
+  },
+  "supportTicketNothing": {
+    "message": "Отправлять нечего."
+  },
+  "supportTicketOpen": {
+    "message": "Открыть заявку"
+  },
+  "supportTicketOpenSupport": {
+    "message": "Открыть поддержку"
+  },
+  "supportTicketOrders": {
+    "message": "Заказы в заявке"
+  },
+  "supportTicketOverflow": {
+    "message": "В одну заявку входит до $MAX$ заказов. Ещё $COUNT$ можно отправить следующей заявкой.",
+    "placeholders": {
+      "count": {
+        "content": "$2",
+        "example": "4"
+      },
+      "max": {
+        "content": "$1",
+        "example": "25"
+      }
+    }
+  },
+  "supportTicketRemoveFromList": {
+    "message": "Убрать из списка"
+  },
+  "supportTicketRemoveFromTicket": {
+    "message": "Убрать из заявки"
+  },
+  "supportTicketRetry": {
+    "message": "Повторить"
+  },
+  "supportTicketSend": {
+    "message": "Отправить заявку"
+  },
+  "supportTicketSendFromCopy": {
+    "message": "Отправить в поддержку"
+  },
+  "supportTicketSending": {
+    "message": "Отправляю заявку…"
+  },
+  "supportTicketSent": {
+    "message": "Заявка отправлена. Ответ поддержки придёт в эту заявку."
+  },
+  "supportTicketSentToast": {
+    "message": "Заявка в поддержку FunPay отправлена."
+  },
+  "supportTicketSkippedNotPaid": {
+    "message": "Уже не ждут подтверждения и в заявку не попадут: $LIST$",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "#BLPWJF6T"
+      }
+    }
+  },
+  "supportTicketSkippedRecent": {
+    "message": "Уже отправлялись в поддержку за последние сутки и в заявку не попадут: $LIST$",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "#BLPWJF6T (10.09, 14:05)"
+      }
+    }
+  },
+  "supportTicketSkippedUnseen": {
+    "message": "Не нашлись среди неподтверждённых продаж и в заявку не попадут: $LIST$",
+    "placeholders": {
+      "list": {
+        "content": "$1",
+        "example": "#BLPWJF6T"
+      }
+    }
+  },
+  "supportTicketText": {
+    "message": "Текст заявки"
+  },
+  "supportTicketTextMany": {
+    "message": "Здравствуйте! Покупатели не подтвердили заказы $ORDERS$. Товар передан, это видно в чатах заказов. Прошу подтвердить эти заказы. Спасибо!",
+    "placeholders": {
+      "orders": {
+        "content": "$1",
+        "example": "#BLPWJF6T, #GZSHW9UT"
+      }
+    }
+  },
+  "supportTicketTextOne": {
+    "message": "Здравствуйте! Покупатель не подтвердил заказ $ORDERS$. Товар передан, это видно в чате заказа. Прошу подтвердить заказ. Спасибо!",
+    "placeholders": {
+      "orders": {
+        "content": "$1",
+        "example": "#BLPWJF6T"
+      }
+    }
+  },
+  "supportTicketTitle": {
+    "message": "Заявка в поддержку FunPay"
+  },
+  "supportTicketUncertainMark": {
+    "message": "результат неизвестен"
+  },
+  "tariffsBasicIncluded": {
+    "message": "Бесплатно"
+  },
+  "tariffsBuyButton": {
+    "message": "Купить"
+  },
+  "tariffsBuyFailed": {
+    "message": "Не удалось перейти к оплате. Попробуйте ещё раз."
+  },
+  "tariffsBuyOpening": {
+    "message": "Открываем оплату…"
+  },
+  "tariffsCurrentPlanLabel": {
+    "message": "Текущий план"
+  },
+  "tariffsEmpty": {
+    "message": "Нет доступных планов."
+  },
+  "tariffsLoadFailed": {
+    "message": "Не удалось загрузить планы ($REASON$)",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "tariffsLoading": {
+    "message": "Загрузка…"
+  },
+  "tariffsLoginRequired": {
+    "message": "Сначала войдите в аккаунт"
+  },
+  "tariffsObtainedLabel": {
+    "message": "Получен"
+  },
+  "tariffsRenewButton": {
+    "message": "Продлить"
+  },
+  "tariffsTitle": {
+    "message": "Статус"
+  },
+  "telegramLinkAlreadyLinked": {
+    "message": "Telegram уже привязан к вашему аккаунту."
+  },
+  "telegramLinkCodeDesc": {
+    "message": "Используйте, если вход через Telegram заблокирован в браузере. Мы выдадим код для отправки боту."
+  },
+  "telegramLinkCodeError": {
+    "message": "Не удалось получить код. Попробуйте ещё раз."
+  },
+  "telegramLinkCodeInstructions": {
+    "message": "Откройте @FunPayLiteBot и отправьте ему этот код."
+  },
+  "telegramLinkCodeOption": {
+    "message": "Привязать по коду"
+  },
+  "telegramLinkCodeSuccess": {
+    "message": "Telegram успешно привязан!"
+  },
+  "telegramLinkCodeWaiting": {
+    "message": "Ожидаем подтверждения от бота…"
+  },
+  "telegramLinkCopied": {
+    "message": "Код скопирован"
+  },
+  "telegramLinkCopy": {
+    "message": "Копировать"
+  },
+  "telegramLinkOAuthDesc": {
+    "message": "Авторизация в браузере через Telegram. Самый быстрый способ, если Telegram у вас открывается."
+  },
+  "telegramLinkOAuthOption": {
+    "message": "Войти через Telegram"
+  },
+  "telegramLinkOpenBot": {
+    "message": "Открыть бота"
+  },
+  "telegramLinkTitle": {
+    "message": "Привязка Telegram"
+  },
+  "telegramLoginCodeButton": {
+    "message": "Войти по коду (Telegram)"
+  },
+  "telegramLoginCodeDesc": {
+    "message": "Если страница Telegram не открывается. Отправьте код боту."
+  },
+  "telegramLoginCodeError": {
+    "message": "Не удалось выполнить вход. Попробуйте ещё раз."
+  },
+  "telegramLoginCodeInstructions": {
+    "message": "Откройте @FunPayLiteBot, отправьте этот код и подтвердите вход."
+  },
+  "telegramLoginCodeOption": {
+    "message": "Вход по коду"
+  },
+  "telegramLoginCodeSuccess": {
+    "message": "Готово! Вы вошли."
+  },
+  "telegramLoginCodeTitle": {
+    "message": "Вход через Telegram"
+  },
+  "telegramLoginCodeWaiting": {
+    "message": "Ожидание подтверждения в Telegram…"
+  },
+  "telegramLoginOAuthDesc": {
+    "message": "Через страницу Telegram (oauth.telegram.org)."
+  },
+  "telegramLoginOAuthOption": {
+    "message": "Стандартный вход"
+  },
+  "transferAbort": {
+    "message": "Прервать"
+  },
+  "transferAborting": {
+    "message": "Останавливаю…"
+  },
+  "transferBadFormat": {
+    "message": "Это не файл экспорта лотов FunPay Lite Bot."
+  },
+  "transferBadJson": {
+    "message": "Это не файл экспорта: не удалось его прочитать."
+  },
+  "transferCancel": {
+    "message": "Отмена"
+  },
+  "transferCreated": {
+    "message": "Создано лотов"
+  },
+  "transferCreatedOff": {
+    "message": "Лоты с чужого профиля созданы выключенными - проверьте их перед включением"
+  },
+  "transferCurrencySkip": {
+    "message": "Пропущено из-за валюты файла"
+  },
+  "transferDone": {
+    "message": "Готово"
+  },
+  "transferEmptyFile": {
+    "message": "В файле нет ни одного лота."
+  },
+  "transferExportButton": {
+    "message": "Экспорт лотов"
+  },
+  "transferExportForeignButton": {
+    "message": "Экспорт лотов продавца"
+  },
+  "transferExportForeignLead": {
+    "message": "Отметьте разделы продавца, которые нужно выгрузить."
+  },
+  "transferExportForeignTitle": {
+    "message": "Экспорт лотов продавца"
+  },
+  "transferExportLead": {
+    "message": "Отметьте разделы, которые нужно экспортировать."
+  },
+  "transferExportRateLimited": {
+    "message": "FunPay попросил притормозить - экспорт остановлен. Подождите несколько минут и запустите его снова."
+  },
+  "transferExportTitle": {
+    "message": "Экспорт лотов в файл"
+  },
+  "transferFailed": {
+    "message": "Не получилось экспортировать"
+  },
+  "transferFindFar": {
+    "message": "Поискать везде (больше часа)"
+  },
+  "transferFindNear": {
+    "message": "Поискать в моих играх"
+  },
+  "transferFindNote": {
+    "message": "Не хватает разделов? Те, где все лоты выключены, в профиле не видны."
+  },
+  "transferHoursShort": {
+    "message": "ч"
+  },
+  "transferImportButton": {
+    "message": "Импорт лотов"
+  },
+  "transferImportFailed": {
+    "message": "Не получилось импортировать"
+  },
+  "transferImportLead": {
+    "message": "В файле"
+  },
+  "transferImportTitle": {
+    "message": "Импорт лотов из файла"
+  },
+  "transferIncludeDisabled": {
+    "message": "Включая выключенные лоты"
+  },
+  "transferKeepOpenShort": {
+    "message": "Вкладку не закрывать"
+  },
+  "transferKindChips": {
+    "message": "валюта"
+  },
+  "transferKindLots": {
+    "message": "лоты"
+  },
+  "transferLotLimit": {
+    "message": "в разделе уже столько ваших лотов, сколько разрешает FunPay, - новые там не создаются"
+  },
+  "transferMinutesShort": {
+    "message": "мин"
+  },
+  "transferMissingEnglish": {
+    "message": "FunPay требует английское описание, которого нет в файле: сделайте экспорт заново, а если у исходного лота английского текста нет, допишите его сами"
+  },
+  "transferNewerFile": {
+    "message": "Файл сделан более новой версией расширения. Обновите расширение."
+  },
+  "transferNoEnglish": {
+    "message": "Без английской версии, в разделах, где FunPay её требует, не импортируются"
+  },
+  "transferNoRussian": {
+    "message": "Без русской версии, при импорте возьмётся английский текст"
+  },
+  "transferNothingFound": {
+    "message": "Лотов не нашлось"
+  },
+  "transferOtherGames": {
+    "message": "Прочее"
+  },
+  "transferOtherLocalePass": {
+    "message": "вторая языковая версия"
+  },
+  "transferParamUnplaced": {
+    "message": "Параметр не перенесён, оставлено значение по умолчанию"
+  },
+  "transferSaved": {
+    "message": "Сохранено лотов"
+  },
+  "transferSavedChips": {
+    "message": "валютных разделов"
+  },
+  "transferSearch": {
+    "message": "Поиск по названию"
+  },
+  "transferSearching": {
+    "message": "Ищу разделы с вашими лотами"
+  },
+  "transferSectionSkipped": {
+    "message": "раздел пропущен"
+  },
+  "transferSelectAll": {
+    "message": "Выбрать все"
+  },
+  "transferSelected": {
+    "message": "Выбрано разделов"
+  },
+  "transferSkippedDeleted": {
+    "message": "Пропущено удалённых"
+  },
+  "transferSkippedDisabled": {
+    "message": "Пропущено выключенных"
+  },
+  "transferStartExport": {
+    "message": "Экспорт"
+  },
+  "transferStartImport": {
+    "message": "Импорт"
+  },
+  "transferStopped": {
+    "message": "Остановлено"
+  },
+  "transferUnderMinute": {
+    "message": "меньше минуты"
+  },
+  "transferWarnKeepOpen": {
+    "message": "Не закрывайте эту вкладку и не уходите со страницы, пока идёт работа."
+  },
+  "transferWarnPublicOff": {
+    "message": "Выключенных лотов на сайте не видно, поэтому в файл они не попадут. Созданные из такого файла лоты будут выключены - проверьте их перед включением."
+  },
+  "transferWarnPublicOnly": {
+    "message": "С чужого профиля читается только то, что видит покупатель: описания, цена и наличие. Товары автовыдачи и сообщение после оплаты не попадут - их видит лишь владелец лота."
+  },
+  "transferWarnSecrets": {
+    "message": "В файл попадут товары автовыдачи, включая логины и пароли. Храните его так же, как пароль."
+  },
+  "transferWarnTime": {
+    "message": "Это займёт примерно"
+  },
+  "transferWroteChips": {
+    "message": "валютных разделов"
+  },
+  "trialAlreadyUsed": {
+    "message": "Пробный период на этом аккаунте FunPay уже был."
+  },
+  "trialClosed": {
+    "message": "Пробный период сейчас недоступен. Попробуйте позже."
+  },
+  "trialEndedBody": {
+    "message": "Функции Premium выключены. Ваши настройки сохранены: оформите Premium, и всё заработает снова, без повторной настройки."
+  },
+  "trialEndedBuy": {
+    "message": "Оформить Premium"
+  },
+  "trialEndedLater": {
+    "message": "Не сейчас"
+  },
+  "trialEndedOffLead": {
+    "message": "Выключилось:"
+  },
+  "trialEndedOffMore": {
+    "message": "и ещё $N$",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "trialEndedOtherPlans": {
+    "message": "Другие тарифы"
+  },
+  "trialEndedTitle": {
+    "message": "Пробный Premium закончился"
+  },
+  "trialEndingToast": {
+    "message": "Пробный Premium закончится через $LEFT$. Оформите Premium, чтобы ничего не выключилось - настройки сохранятся.",
+    "placeholders": {
+      "left": {
+        "content": "$1"
+      }
+    }
+  },
+  "trialEndsHours": {
+    "message": "$N$ ч",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "trialEndsMinutes": {
+    "message": "$N$ мин",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  },
+  "trialFailed": {
+    "message": "Не получилось включить пробный период. Попробуйте позже."
+  },
+  "trialFunpayUnreachable": {
+    "message": "Не удалось проверить аккаунт на FunPay. Попробуйте ещё раз."
+  },
+  "trialHasPaidPlan": {
+    "message": "Пробный период - для тех, у кого ещё не было платного тарифа."
+  },
+  "trialLinkFailed": {
+    "message": "Не получилось привязать аккаунт FunPay. Попробуйте ещё раз."
+  },
+  "trialNeedsFunpay": {
+    "message": "Войдите в аккаунт FunPay в этом браузере, чтобы получить пробный период."
+  },
+  "trialNeedsLogin": {
+    "message": "Войдите в аккаунт, чтобы включить пробный период."
+  },
+  "trialNotEstablished": {
+    "message": "Пробный период доступен продавцам, у которых на FunPay есть хотя бы один отзыв."
+  },
+  "trialOfferBody": {
+    "message": "Это подарок от нас: все функции расширения открыты на 3 дня - используйте всё, что захочется. Карта не нужна."
+  },
+  "trialOfferLater": {
+    "message": "Не сейчас"
+  },
+  "trialOfferNote": {
+    "message": "Подарок закрепится за вашим аккаунтом FunPay."
+  },
+  "trialOfferStart": {
+    "message": "Получить Premium на 3 дня"
+  },
+  "trialOfferTitle": {
+    "message": "3 дня Premium - бесплатно"
+  },
+  "trialOfferWorking": {
+    "message": "Включаю…"
+  },
+  "trialStartedToast": {
+    "message": "Premium включён на 3 дня. Все функции уже доступны."
+  },
+  "unconfirmedOrdersButton": {
+    "message": "Скопировать неподтверждённые"
+  },
+  "unconfirmedOrdersClose": {
+    "message": "Закрыть"
+  },
+  "unconfirmedOrdersCopied": {
+    "message": "Скопировано ✓"
+  },
+  "unconfirmedOrdersCopy": {
+    "message": "Копировать"
+  },
+  "unconfirmedOrdersCount": {
+    "message": "Найдено: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      }
+    }
+  },
+  "unconfirmedOrdersLoading": {
+    "message": "Загрузка…"
+  },
+  "unconfirmedOrdersStatusError": {
+    "message": "Не удалось получить список"
+  },
+  "unconfirmedOrdersThreshold12": {
+    "message": "Оплачены >12 часов"
+  },
+  "unconfirmedOrdersThreshold24": {
+    "message": "Оплачены >24 часов"
+  },
+  "unconfirmedOrdersThreshold48": {
+    "message": "Оплачены >48 часов"
+  },
+  "unconfirmedOrdersThreshold72": {
+    "message": "Оплачены >72 часов"
+  },
+  "unconfirmedOrdersThresholdAll": {
+    "message": "Все оплаченные"
+  },
+  "unconfirmedSalesTitle": {
+    "message": "Неподтверждённые продажи"
+  },
+  "updateBannerBody": {
+    "message": "У вас установлена $CURRENT$, доступна $LATEST$.",
+    "placeholders": {
+      "current": {
+        "content": "$1",
+        "example": "2.1.2"
+      },
+      "latest": {
+        "content": "$2",
+        "example": "2.2.0"
+      }
+    }
+  },
+  "updateBannerTitle": {
+    "message": "Вышла новая версия расширения"
+  },
+  "updateStep1": {
+    "message": "Переходим на страницу расширений браузера: chrome://extensions/"
+  },
+  "updateStep2": {
+    "message": "Включаем Режим разработчика."
+  },
+  "updateStep3": {
+    "message": "Нажимаем кнопку \"Обновить\"."
+  },
+  "updateStepFirefox1": {
+    "message": "Переходим на страницу дополнений: about:addons (меню Firefox → «Дополнения и темы»)"
+  },
+  "updateStepFirefox2": {
+    "message": "Нажимаем на шестерёнку над списком расширений."
+  },
+  "updateStepFirefox3": {
+    "message": "Выбираем «Проверить наличие обновлений»."
+  },
+  "welcomeMessageAddImage": {
+    "message": "Добавить изображение"
+  },
+  "welcomeMessageCooldownDesc": {
+    "message": "Если покупатель напишет снова после этого времени, сообщение отправится повторно. 0 - отправлять только один раз для каждого чата."
+  },
+  "welcomeMessageCooldownLabel": {
+    "message": "Отправлять повторно через"
+  },
+  "welcomeMessageDesc": {
+    "message": "Автоматически отправляет заданное сообщение покупателю, который написал вам впервые (или снова - по истечении таймаута). Работает в фоне, пока запущен браузер."
+  },
+  "welcomeMessageImageFailed": {
+    "message": "Не удалось добавить изображение."
+  },
+  "welcomeMessageImageNotImage": {
+    "message": "Выберите изображение."
+  },
+  "welcomeMessageImagesLabel": {
+    "message": "Изображения (необязательно)"
+  },
+  "welcomeMessagePlaceholder": {
+    "message": "Здравствуйте! Спасибо за обращение, отвечу в ближайшее время."
+  },
+  "welcomeMessageRemoveImage": {
+    "message": "Удалить"
+  },
+  "welcomeMessageSettings": {
+    "message": "Настройки"
+  },
+  "welcomeMessageTitle": {
+    "message": "Приветственное сообщение"
+  },
+  "welcomeMessageUnitDays": {
+    "message": "дней"
+  },
+  "welcomeMessageUnitHours": {
+    "message": "часов"
+  },
+  "welcomeMessageVars": {
+    "message": "Переменные: {buyername} - имя покупателя, {welcome} - приветствие по времени суток, {date} - дата и время."
+  }
+}
